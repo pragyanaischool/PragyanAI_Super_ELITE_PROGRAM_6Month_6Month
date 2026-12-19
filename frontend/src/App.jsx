@@ -536,7 +536,7 @@ export default function App() {
                   Download PDF
                 </a>
                 <a
-                  href={PDF_PITCH_URL}
+                  href={`https://docs.google.com/viewer?url=${encodeURIComponent(PDF_PITCH_GITHUB)}&embedded=false`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 sm:flex-none text-center bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 text-xs font-semibold py-2.5 px-4 rounded-xl transition whitespace-nowrap"
@@ -575,7 +575,7 @@ export default function App() {
                   Download PDF
                 </a>
                 <a
-                  href={PDF_ECOSYSTEM_URL}
+                  href={`https://docs.google.com/viewer?url=${encodeURIComponent(PDF_ECOSYSTEM_GITHUB)}&embedded=false`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 sm:flex-none text-center bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 text-xs font-semibold py-2.5 px-4 rounded-xl transition whitespace-nowrap"
