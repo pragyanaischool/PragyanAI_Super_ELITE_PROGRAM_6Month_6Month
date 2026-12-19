@@ -1,6 +1,6 @@
 # Netlify configuration for PragyanAI 6+6 Month AI Engineering & Innovation Program
 [build]
-  publish = "."
+  publish = "frontend"
 
 [[headers]]
   for = "/*"
