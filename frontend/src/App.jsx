@@ -471,71 +471,94 @@ export default function App() {
 
       <section
         id="overview"
-        className="relative bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white py-20 lg:py-28 overflow-hidden"
+        className="relative bg-[#070B14] text-white py-20 lg:py-28 overflow-hidden"
       >
-        {/* Ambient Glow Orbs */}
-        <div className="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl animate-pulse" />
-        <div className="pointer-events-none absolute bottom-0 right-0 w-[28rem] h-[28rem] bg-cyan-500/15 rounded-full blur-3xl" />
+        {/* Subtle Architectural Grid & Ambient Glow */}
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.07]"
+          style={{
+            backgroundImage:
+              "linear-gradient(to right, #94a3b8 1px, transparent 1px), linear-gradient(to bottom, #94a3b8 1px, transparent 1px)",
+            backgroundSize: "48px 48px",
+          }}
+        />
+        <div className="pointer-events-none absolute -top-32 left-1/4 w-[32rem] h-[32rem] bg-orange-500/20 rounded-full blur-[120px]" />
+        <div className="pointer-events-none absolute -bottom-32 right-1/4 w-[32rem] h-[32rem] bg-cyan-500/15 rounded-full blur-[120px]" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-400/30 text-orange-300 text-xs font-bold uppercase tracking-wider shadow-sm">
-              <span className="w-2 h-2 rounded-full bg-orange-400 animate-ping" />
+          <div className="lg:col-span-7 space-y-7">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.06] border border-white/15 backdrop-blur-md text-orange-300 text-xs font-bold uppercase tracking-wider shadow-lg">
+              <span className="w-2 h-2 rounded-full bg-orange-400 animate-pulse" />
               Founding Batch • 6+6 Month AI Engineering &amp; Innovation Program
             </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]">
-              From Learning AI to{" "}
+
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.75rem] font-black tracking-tight leading-[1.05]">
+              Build Production AI.{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-300 to-cyan-300">
-                Shipping MVPs &amp; Research
+                Launch MVPs &amp; Research.
               </span>
             </h1>
+
             <p className="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-              Built for graduates, engineers, and innovators: <strong className="text-white">30:70 Theory-to-Practice</strong>,{" "}
-              <strong className="text-orange-300">6×100+ Activities</strong>,{" "}
-              <strong className="text-cyan-300">6 Mandatory Deliverables</strong>, and 5 parallel specialization tracks.
+              An intensive 12-month career accelerator powered by our{" "}
+              <strong className="text-white">30:70 Theory-to-Practice</strong> model,{" "}
+              <strong className="text-orange-300">6×100+ Activities</strong>, and{" "}
+              <strong className="text-cyan-300">6 Mandatory Deliverables</strong> across 5 parallel tracks.
             </p>
 
-            <div className="flex flex-wrap gap-3 pt-2">
-              <a href="#syllabus" className="bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold px-6 py-3.5 rounded-2xl shadow-lg shadow-orange-500/25 transition text-sm sm:text-base">
-                Explore Full Syllabus
+            <div className="flex flex-wrap gap-3.5 pt-1">
+              <a
+                href="#apply"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-extrabold px-7 py-3.5 rounded-2xl shadow-lg shadow-orange-500/30 transition transform hover:-translate-y-0.5 text-sm sm:text-base"
+              >
+                Reserve Founding Seat →
               </a>
-              <a href="#media" className="bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-6 py-3.5 rounded-2xl transition text-sm sm:text-base">
-                Watch Video &amp; PDFs
+              <a
+                href="#syllabus"
+                className="inline-flex items-center gap-2 bg-white/[0.08] hover:bg-white/[0.14] border border-white/15 text-white font-semibold px-6 py-3.5 rounded-2xl backdrop-blur-md transition text-sm sm:text-base"
+              >
+                Explore Syllabus
               </a>
-              <a href="#rag" className="bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/30 text-cyan-200 font-semibold px-6 py-3.5 rounded-2xl transition text-sm sm:text-base">
-                Ask RAG Assistant
+              <a
+                href="#rag"
+                className="inline-flex items-center gap-2 bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/30 text-cyan-200 font-semibold px-6 py-3.5 rounded-2xl transition text-sm sm:text-base"
+              >
+                Ask RAG AI
               </a>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5 pt-4">
               {[
-                { k: "1,000+", v: "Learning Hours" },
-                { k: "600+", v: "6×100+ Series" },
-                { k: "6 × 6", v: "Deliverables" },
-                { k: "₹6–25L", v: "Salary Band" },
+                { k: "1,000+", v: "Learning Hours", accent: "text-orange-400" },
+                { k: "600+", v: "6×100+ Series", accent: "text-cyan-300" },
+                { k: "6 × 6", v: "Deliverables", accent: "text-emerald-300" },
+                { k: "₹6–25L", v: "Salary Band", accent: "text-amber-300" },
               ].map((s) => (
-                <div key={s.v} className="bg-white/5 hover:bg-white/10 border border-white/10 hover:border-orange-400/40 rounded-2xl p-3.5 transition transform hover:-translate-y-1">
-                  <div className="text-xl sm:text-2xl font-black text-orange-400">{s.k}</div>
-                  <div className="text-xs text-slate-300 mt-0.5">{s.v}</div>
+                <div
+                  key={s.v}
+                  className="bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-white/25 rounded-2xl p-4 backdrop-blur-sm transition"
+                >
+                  <div className={`text-2xl font-black tracking-tight ${s.accent}`}>{s.k}</div>
+                  <div className="text-xs text-slate-400 mt-1 font-medium">{s.v}</div>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="lg:col-span-5">
-            <div className="bg-white/5 backdrop-blur-xl border border-white/15 rounded-3xl p-6 shadow-2xl space-y-5 hover:border-orange-400/30 transition">
+            <div className="bg-gradient-to-b from-white/[0.08] to-white/[0.02] backdrop-blur-2xl border border-white/15 rounded-[2rem] p-6 shadow-2xl space-y-5">
               <div className="relative h-56 rounded-2xl overflow-hidden bg-slate-900 border border-white/10 group">
                 <img
                   src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80"
                   alt="AI Engineering & Neural Architecture"
                   className="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent flex items-end p-4">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#070B14] via-[#070B14]/40 to-transparent flex items-end p-5">
                   <div>
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-orange-400">
-                      Founding Batch • First 100
+                    <span className="text-[11px] font-bold uppercase tracking-widest text-orange-400">
+                      Founding Batch • First 100 Seats
                     </span>
-                    <div className="text-lg font-extrabold text-white">
+                    <div className="text-lg font-extrabold text-white mt-0.5">
                       Agentic AI, GenAI, CV, ML &amp; Full Stack
                     </div>
                   </div>
@@ -543,15 +566,15 @@ export default function App() {
               </div>
 
               <div className="space-y-2.5 text-sm">
-                <div className="flex items-center justify-between bg-white/5 px-4 py-3 rounded-xl border border-white/10">
+                <div className="flex items-center justify-between bg-white/[0.05] px-4 py-3 rounded-xl border border-white/10">
                   <span className="text-slate-300">Phase 1 (Months 1–6)</span>
                   <span className="font-bold text-cyan-300">Core + 5 Parallel Tracks</span>
                 </div>
-                <div className="flex items-center justify-between bg-white/5 px-4 py-3 rounded-xl border border-white/10">
+                <div className="flex items-center justify-between bg-white/[0.05] px-4 py-3 rounded-xl border border-white/10">
                   <span className="text-slate-300">Phase 2 (Months 7–12)</span>
                   <span className="font-bold text-orange-300">MVPs, Papers &amp; Careers</span>
                 </div>
-                <div className="flex items-center justify-between bg-white/5 px-4 py-3 rounded-xl border border-white/10">
+                <div className="flex items-center justify-between bg-white/[0.05] px-4 py-3 rounded-xl border border-white/10">
                   <span className="text-slate-300">Founder &amp; Mentor</span>
                   <span className="font-bold text-emerald-300">Sateesh Ambesange (NITK)</span>
                 </div>
