@@ -28,8 +28,9 @@ const NAV_ITEMS = [
   { id: "syllabus", label: "Syllabus" },
   { id: "ecosystem", label: "6×100+ & Tracks" },
   { id: "careers", label: "8 Job Roles" },
+  { id: "roi", label: "ROI Calculator" },
   { id: "rag", label: "Ask RAG AI" },
-  { id: "pricing", label: "Fees & ROI" },
+  { id: "pricing", label: "Fees & Apply" },
 ];
 
 const SYLLABUS_MODULES = [
@@ -262,6 +263,8 @@ export default function App() {
   const [syllabusQuery, setSyllabusQuery] = useState("");
   const [activeSeriesIdx, setActiveSeriesIdx] = useState(0);
   const [activeRoleIdx, setActiveRoleIdx] = useState(0);
+  const [targetLpa, setTargetLpa] = useState(14);
+  const [roiMonths] = useState(12);
 
   const [ragInput, setRagInput] = useState("");
   const [ragLoading, setRagLoading] = useState(false);
@@ -470,11 +473,15 @@ export default function App() {
         id="overview"
         className="relative bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white py-20 lg:py-28 overflow-hidden"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+        {/* Ambient Glow Orbs */}
+        <div className="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl animate-pulse" />
+        <div className="pointer-events-none absolute bottom-0 right-0 w-[28rem] h-[28rem] bg-cyan-500/15 rounded-full blur-3xl" />
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-400/30 text-orange-300 text-xs font-bold uppercase tracking-wider">
-              <span className="w-2 h-2 rounded-full bg-orange-400 animate-pulse" />
-              6+6 Month AI Engineering &amp; Innovation Program
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-400/30 text-orange-300 text-xs font-bold uppercase tracking-wider shadow-sm">
+              <span className="w-2 h-2 rounded-full bg-orange-400 animate-ping" />
+              Founding Batch • 6+6 Month AI Engineering &amp; Innovation Program
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]">
               From Learning AI to{" "}
@@ -507,7 +514,7 @@ export default function App() {
                 { k: "6 × 6", v: "Deliverables" },
                 { k: "₹6–25L", v: "Salary Band" },
               ].map((s) => (
-                <div key={s.v} className="bg-white/5 border border-white/10 rounded-2xl p-3.5">
+                <div key={s.v} className="bg-white/5 hover:bg-white/10 border border-white/10 hover:border-orange-400/40 rounded-2xl p-3.5 transition transform hover:-translate-y-1">
                   <div className="text-xl sm:text-2xl font-black text-orange-400">{s.k}</div>
                   <div className="text-xs text-slate-300 mt-0.5">{s.v}</div>
                 </div>
@@ -516,14 +523,14 @@ export default function App() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="bg-white/5 border border-white/15 rounded-3xl p-6 shadow-2xl space-y-5">
-              <div className="relative h-52 rounded-2xl overflow-hidden bg-slate-900 border border-white/10">
+            <div className="bg-white/5 backdrop-blur-xl border border-white/15 rounded-3xl p-6 shadow-2xl space-y-5 hover:border-orange-400/30 transition">
+              <div className="relative h-56 rounded-2xl overflow-hidden bg-slate-900 border border-white/10 group">
                 <img
                   src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80"
                   alt="AI Engineering & Neural Architecture"
-                  className="w-full h-full object-cover opacity-85"
+                  className="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex items-end p-4">
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent flex items-end p-4">
                   <div>
                     <span className="text-[11px] font-bold uppercase tracking-wider text-orange-400">
                       Founding Batch • First 100
@@ -785,6 +792,68 @@ export default function App() {
                 {JOB_ROLES[activeRoleIdx].stack.map((tag) => (
                   <span key={tag} className="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-xs font-semibold">{tag}</span>
                 ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Interactive ROI & Salary Calculator */}
+      <section id="roi" className="py-20 bg-gradient-to-br from-indigo-950 via-slate-950 to-slate-900 text-white border-b border-white/10">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <span className="text-xs font-bold uppercase tracking-widest text-cyan-300 bg-cyan-500/15 border border-cyan-400/30 px-3 py-1 rounded-full">
+              Interactive Estimator
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-black mt-3">Program Investment &amp; ROI Calculator</h2>
+            <p className="text-sm text-slate-300 mt-2">
+              Slide to your target starting package (₹6 LPA – ₹25 LPA) to estimate your Founding Batch payback period.
+            </p>
+          </div>
+
+          <div className="bg-white/5 backdrop-blur-xl border border-white/15 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <label htmlFor="lpa-slider" className="text-sm font-bold text-slate-200">
+                Target Annual CTC (LPA)
+              </label>
+              <span className="text-3xl font-black text-orange-400">₹{targetLpa} LPA</span>
+            </div>
+
+            <input
+              id="lpa-slider"
+              type="range"
+              min={6}
+              max={25}
+              step={1}
+              value={targetLpa}
+              onChange={(e) => setTargetLpa(Number(e.target.value))}
+              className="w-full accent-orange-500 cursor-pointer h-2.5 bg-white/15 rounded-lg"
+            />
+            <div className="flex justify-between text-xs text-slate-400">
+              <span>₹6 LPA</span>
+              <span>₹15 LPA</span>
+              <span>₹25 LPA</span>
+            </div>
+
+            <div className="grid sm:grid-cols-3 gap-4 pt-2">
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+                <div className="text-xs text-slate-400 uppercase font-bold">Total Founding Fee</div>
+                <div className="text-2xl font-black text-white mt-1">₹1.00 Lakh</div>
+                <div className="text-[11px] text-slate-400 mt-0.5">₹50K + ₹50K after placement</div>
+              </div>
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+                <div className="text-xs text-slate-400 uppercase font-bold">Approx. Monthly Gross</div>
+                <div className="text-2xl font-black text-cyan-400 mt-1">
+                  ₹{((targetLpa * 100000) / roiMonths / 1000).toFixed(0)}K
+                </div>
+                <div className="text-[11px] text-slate-400 mt-0.5">Before taxes/deductions</div>
+              </div>
+              <div className="bg-gradient-to-br from-emerald-500/20 to-teal-500/10 border border-emerald-400/30 rounded-2xl p-4 text-center">
+                <div className="text-xs text-emerald-300 uppercase font-bold">Est. Fee Payback</div>
+                <div className="text-2xl font-black text-emerald-400 mt-1">
+                  ~{Math.max(1, (1 / (targetLpa / 12))).toFixed(1)} mo
+                </div>
+                <div className="text-[11px] text-slate-300 mt-0.5">First-year value: {targetLpa}x</div>
               </div>
             </div>
           </div>
