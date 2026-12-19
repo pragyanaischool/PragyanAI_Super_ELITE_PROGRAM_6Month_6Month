@@ -6,8 +6,12 @@ const LOGO_LOCAL = "./PragyanAI_Transperent.png";
 const LOGO_GITHUB =
   "https://raw.githubusercontent.com/pragyanaischool/PragyanAI_Super_ELITE_PROGRAM_6Month_6Month/main/PragyanAI_Transperent.png";
 const PDF_PITCH_URL = "./Passed%20Out%20Student%20Program%20-%20Pitch.pdf";
+const PDF_PITCH_GITHUB =
+  "https://raw.githubusercontent.com/pragyanaischool/PragyanAI_Super_ELITE_PROGRAM_6Month_6Month/main/Passed%20Out%20Student%20Program%20-%20Pitch.pdf";
 const PDF_ECOSYSTEM_URL =
   "./PragyanAI%20-%206%20Month%20Plus%206%20Months%20-%20Unique%20Programs.pdf";
+const PDF_ECOSYSTEM_GITHUB =
+  "https://raw.githubusercontent.com/pragyanaischool/PragyanAI_Super_ELITE_PROGRAM_6Month_6Month/main/PragyanAI%20-%206%20Month%20Plus%206%20Months%20-%20Unique%20Programs.pdf";
 
 const CONTACT = {
   founder: "Sateesh Ambesange",
@@ -436,9 +440,22 @@ export default function App() {
       {/* MEDIA & PDFs */}
       <section id="media" className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <h2 className="text-3xl font-black text-slate-900">Video Walkthrough, Audio &amp; PDFs</h2>
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-widest text-orange-600 bg-orange-50 px-3 py-1 rounded-full">
+                Watch • Listen • Download
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-black text-slate-900 mt-3">
+                Video Walkthrough, Audio &amp; Official PDFs
+              </h2>
+            </div>
+            <p className="text-sm text-slate-500 max-w-md">
+              Preview or download both official program brochures directly.
+            </p>
+          </div>
+
           <div className="grid lg:grid-cols-12 gap-8">
-            <div className="lg:col-span-7 bg-slate-950 rounded-3xl overflow-hidden border border-slate-800 shadow-lg">
+            <div className="lg:col-span-7 bg-slate-950 rounded-3xl overflow-hidden border border-slate-800 shadow-lg flex flex-col">
               <div className="aspect-video w-full">
                 <iframe
                   className="w-full h-full"
@@ -447,9 +464,21 @@ export default function App() {
                   allowFullScreen
                 />
               </div>
+              <div className="px-6 py-4 flex items-center justify-between text-sm text-white bg-slate-950">
+                <span className="font-bold">Official Program Walkthrough</span>
+                <a
+                  href="https://youtu.be/Kk7CxtadiCQ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-bold text-orange-400 hover:text-orange-300"
+                >
+                  Open YouTube ↗
+                </a>
+              </div>
             </div>
-            <div className="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-lg">
-              <div className="aspect-video w-full rounded-xl overflow-hidden bg-black">
+
+            <div className="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-6 flex flex-col justify-between space-y-4 shadow-lg border border-slate-800">
+              <div className="aspect-video w-full rounded-2xl overflow-hidden bg-black border border-white/10">
                 <iframe
                   className="w-full h-full"
                   src="https://www.youtube.com/embed/IG-xto0ob44?rel=0"
@@ -457,20 +486,101 @@ export default function App() {
                   allowFullScreen
                 />
               </div>
-              <div className="grid grid-cols-2 gap-2.5">
+              <div className="flex items-center justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-cyan-400">
+                    Audio Deep-Dive
+                  </span>
+                  <h3 className="text-lg font-bold text-white">How PragyanAI Works</h3>
+                </div>
+                <a
+                  href="https://youtu.be/IG-xto0ob44"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-bold text-orange-400 hover:text-orange-300"
+                >
+                  Audio Link ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Dedicated High-Contrast PDF Brochure Cards */}
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-slate-50 border border-slate-200 hover:border-orange-400 rounded-3xl p-6 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+              <div className="flex items-start gap-4">
+                <div className="w-14 h-14 rounded-2xl bg-orange-500 text-white flex flex-col items-center justify-center shrink-0 shadow-sm">
+                  <span className="text-[11px] font-black uppercase tracking-wider">PDF</span>
+                  <span className="text-[10px] font-semibold opacity-90">64p</span>
+                </div>
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-orange-600">
+                    Complete Pitch Deck
+                  </span>
+                  <h4 className="text-lg font-bold text-slate-900 mt-0.5">
+                    Passed Out Student Program — Pitch
+                  </h4>
+                  <p className="text-xs text-slate-600 mt-1">
+                    Full 6+6 month roadmap, 5 parallel tracks, 6 project levels, founder profile, fees &amp; ROI.
+                  </p>
+                </div>
+              </div>
+              <div className="flex sm:flex-col gap-2 shrink-0 w-full sm:w-auto">
+                <a
+                  href={PDF_PITCH_GITHUB}
+                  download="PragyanAI-Passed-Out-Student-Program-Pitch.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 sm:flex-none text-center bg-slate-950 hover:bg-slate-800 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition whitespace-nowrap"
+                >
+                  Download PDF
+                </a>
                 <a
                   href={PDF_PITCH_URL}
-                  download="PragyanAI-Pitch.pdf"
-                  className="text-center bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold py-2.5 px-3 rounded-xl transition"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 sm:flex-none text-center bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 text-xs font-semibold py-2.5 px-4 rounded-xl transition whitespace-nowrap"
                 >
-                  Pitch PDF (64p)
+                  Preview
+                </a>
+              </div>
+            </div>
+
+            <div className="bg-slate-50 border border-slate-200 hover:border-blue-400 rounded-3xl p-6 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+              <div className="flex items-start gap-4">
+                <div className="w-14 h-14 rounded-2xl bg-blue-600 text-white flex flex-col items-center justify-center shrink-0 shadow-sm">
+                  <span className="text-[11px] font-black uppercase tracking-wider">PDF</span>
+                  <span className="text-[10px] font-semibold opacity-90">21p</span>
+                </div>
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
+                    Ecosystem Blueprint
+                  </span>
+                  <h4 className="text-lg font-bold text-slate-900 mt-0.5">
+                    How Our Program Is Different
+                  </h4>
+                  <p className="text-xs text-slate-600 mt-1">
+                    Traditional vs PragyanAI, 6-Way Learning Cycle, 6×100+ Series &amp; 6 Mandatory Deliverables.
+                  </p>
+                </div>
+              </div>
+              <div className="flex sm:flex-col gap-2 shrink-0 w-full sm:w-auto">
+                <a
+                  href={PDF_ECOSYSTEM_GITHUB}
+                  download="PragyanAI-How-We-Are-Different-Ecosystem.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 sm:flex-none text-center bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition whitespace-nowrap"
+                >
+                  Download PDF
                 </a>
                 <a
                   href={PDF_ECOSYSTEM_URL}
-                  download="PragyanAI-Ecosystem.pdf"
-                  className="text-center bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold py-2.5 px-3 rounded-xl transition"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 sm:flex-none text-center bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 text-xs font-semibold py-2.5 px-4 rounded-xl transition whitespace-nowrap"
                 >
-                  Ecosystem PDF (21p)
+                  Preview
                 </a>
               </div>
             </div>
