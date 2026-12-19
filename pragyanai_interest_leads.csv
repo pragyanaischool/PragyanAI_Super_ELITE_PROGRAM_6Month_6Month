@@ -1,0 +1,5 @@
+lead_id,timestamp_ist,date,full_name,phone,email,profile,track,message,status
+"LEAD-101A2B3C","2026-12-18 11:05:10 IST","2026-12-18","Aarav Sharma","+91 98450 11223","aarav.sharma@example.com","Passed Out Graduate","Agentic AI & Generative AI Engineer","2025 CSE graduate interested in Founding Batch counseling.","Counseling Scheduled"
+"LEAD-202D4E5F","2026-12-18 16:20:44 IST","2026-12-18","Priya Nair","+91 99001 44556","priya.nair@example.com","Working Professional","AI Solutions & MLOps Engineer","Looking for weekend/evening mentorship & System Design track.","New Inquiry"
+"LEAD-303G6H7J","2026-12-19 10:45:31 IST","2026-12-19","Rohan Kulkarni","+91 97412 88990","rohan.k@example.com","Final Year Student","Full Stack AI Developer","Interested in 6+6 month program and IEEE research paper guidance.","New Inquiry"
+"LEAD-404K8L9M","2026-12-19 16:02:11 IST","2026-12-19","Dr. Kavita Deshmukh","+91 98801 77665","hod.cse@college-example.edu.in","College / Institution","Not Sure — Need Counseling","Want to discuss institutional MoU & hackathon collaboration for 120 students.","Priority Institutional Lead"
