@@ -29,3 +29,14 @@ overflow-x: hidden;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Program experience enhancements */
+html { scroll-padding-top: 5.5rem; }
+section[id] { scroll-margin-top: 5.5rem; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(249,115,22,.55);
+  outline-offset: 3px;
+}
+.program-image { display:block; width:100%; height:auto; }

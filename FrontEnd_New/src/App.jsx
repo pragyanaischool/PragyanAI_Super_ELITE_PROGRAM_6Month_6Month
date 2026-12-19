@@ -22,10 +22,17 @@ const CONTACT = {
 
 const NAV_ITEMS = [
   { id: "overview", label: "Overview" },
+  { id: "why-pragyanai", label: "Why PragyanAI" },
+  { id: "transformation", label: "Transformation" },
+  { id: "trainer", label: "Trainer" },
+  { id: "how-program-runs", label: "How It Runs" },
+  { id: "quality-education", label: "Education Quality" },
+  { id: "flyers", label: "Program Flyers" },
   { id: "media", label: "Video & PDFs" },
   { id: "syllabus", label: "Syllabus" },
   { id: "ecosystem", label: "6×100+" },
   { id: "careers", label: "Job Roles" },
+  { id: "outcomes", label: "Beyond Placement" },
   { id: "roi", label: "ROI" },
   { id: "rag", label: "Ask AI" },
   { id: "faq", label: "FAQs" },
@@ -191,6 +198,11 @@ export default function App() {
   const [activeNav, setActiveNav] = useState("overview");
   const [scrollProgress, setScrollProgress] = useState(0);
   const [openFaq, setOpenFaq] = useState(0);
+  const [activeTransformation, setActiveTransformation] = useState(0);
+  const [activeLearningWay, setActiveLearningWay] = useState(0);
+  const [activeProgramStep, setActiveProgramStep] = useState(0);
+  const [activeQualityFocus, setActiveQualityFocus] = useState(0);
+  const [activeAudience, setActiveAudience] = useState("students");
   const [logoSrc, setLogoSrc] = useState(LOGO_LOCAL);
   const [logoFallback, setLogoFallback] = useState(false);
 
@@ -357,7 +369,7 @@ export default function App() {
           </a>
 
           <nav className="hidden lg:flex items-center gap-1 text-sm font-semibold" aria-label="Main navigation">
-            {NAV_ITEMS.filter((item) => item.id !== "faq").map((item) => (
+            {NAV_ITEMS.filter((item) => ["overview", "why-pragyanai", "transformation", "how-program-runs", "syllabus", "careers"].includes(item.id)).map((item) => (
               <a key={item.id} href={`#${item.id}`} aria-current={activeNav === item.id ? "location" : undefined}
                 className={`nav-link px-3 py-2 rounded-xl transition ${activeNav === item.id ? "text-white bg-white/10 nav-active" : "text-slate-300 hover:text-white hover:bg-white/10"}`}>
                 {item.label}
@@ -366,7 +378,7 @@ export default function App() {
             <div className="relative group">
               <button type="button" className="px-3 py-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition inline-flex items-center gap-1">Explore <span className="text-xs">▾</span></button>
               <div className="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition absolute right-0 top-full mt-2 w-60 rounded-2xl border border-white/10 bg-slate-900 p-2 shadow-2xl">
-                {[{id:"ecosystem",label:"6×100+ Ecosystem",sub:"Learn • Build • Innovate"},{id:"careers",label:"Career Pathways",sub:"Explore AI job roles"},{id:"roi",label:"ROI Calculator",sub:"Estimate salary scenarios"},{id:"faq",label:"Frequently Asked Questions",sub:"Admissions & program details"}].map(link => <a key={link.id} href={`#${link.id}`} className="block rounded-xl px-3 py-3 hover:bg-white/10"><span className="block text-sm text-white font-bold">{link.label}</span><span className="block text-xs text-slate-400 mt-0.5">{link.sub}</span></a>)}
+                {[{id:"why-pragyanai",label:"Why PragyanAI",sub:"What makes the model different"},{id:"transformation",label:"Student Transformation",sub:"From foundation to capability"},{id:"trainer",label:"Trainer Profile",sub:"Industry and teaching experience"},{id:"how-program-runs",label:"How the Program Runs",sub:"Daily learning and 6+6 journey"},{id:"quality-education",label:"Quality of Education",sub:"Expert-led, hands-on and assessed"},{id:"flyers",label:"Program Flyers",sub:"Visual program overview"},{id:"ecosystem",label:"6×100+ Ecosystem",sub:"Explore the learning framework"},{id:"careers",label:"Career Pathways",sub:"Explore AI job roles"},{id:"outcomes",label:"Beyond Placement",sub:"Build a professional identity"},{id:"faq",label:"Frequently Asked Questions",sub:"Admissions & program details"}].map(link => <a key={link.id} href={`#${link.id}`} className="block rounded-xl px-3 py-3 hover:bg-white/10"><span className="block text-sm text-white font-bold">{link.label}</span><span className="block text-xs text-slate-400 mt-0.5">{link.sub}</span></a>)}
               </div>
             </div>
           </nav>
@@ -416,13 +428,13 @@ export default function App() {
               Founding Batch • 6+6 Month AI Engineering &amp; Innovation Program
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]">
-              Build Production AI.{" "}
+              Build Your AI Engineering Foundation.{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-300 to-cyan-300">
-                Launch MVPs &amp; Research.
+                Build. Research. Innovate.
               </span>
             </h1>
             <p className="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-              Transform from passive learner to AI engineer with{" "}
+              Go beyond tool-based training. Develop the ability to solve problems, engineer applications, communicate decisions and create value with{" "}
               <strong className="text-white">30:70 Theory-to-Practice</strong>,{" "}
               <strong className="text-orange-300">6×100+ Activities</strong>, and{" "}
               <strong className="text-cyan-300">6 Mandatory Deliverables</strong>.
@@ -462,6 +474,188 @@ export default function App() {
               <div>Founded by Sateesh Ambesange (NITK • 25+ yrs Intel, Samsung, Philips, SanDisk)</div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* WHY PRAGYANAI — POSITIONING */}
+      <section id="why-pragyanai" className="py-20 bg-white border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="max-w-3xl">
+            <span className="text-xs font-extrabold tracking-[.2em] uppercase text-orange-600">The PragyanAI difference</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-black tracking-tight text-slate-950">Not another AI course. <span className="text-orange-600">A capability-building ecosystem.</span></h2>
+            <p className="mt-4 text-slate-600 text-lg leading-relaxed">A certificate tells someone what you studied. Your work should show what you can understand, build, explain, test, improve and deliver.</p>
+          </div>
+          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-4">
+            {[
+              ["01","Strong foundations","Build programming, mathematics, data, software engineering and core computer science foundations before jumping into tools."],
+              ["02","Engineering depth","Move from notebooks and demos to APIs, databases, frontend, backend, testing, deployment and maintainable applications."],
+              ["03","Research mindset","Read and compare papers, identify gaps, frame research questions, reproduce baselines and document experiments."],
+              ["04","Product thinking","Start with users and problems. Define value, UX, feasibility, differentiation, validation and a roadmap—not just a model."],
+              ["05","Communication & leadership","Explain architecture, defend decisions, present demos, collaborate with peers and teach concepts to others."],
+              ["06","Career and business readiness","Build a portfolio, practise interviews, understand customers, pitch solutions and learn how technology creates value."],
+            ].map(([n,title,desc]) => <article key={n} className="group rounded-3xl border border-slate-200 bg-slate-50 p-6 hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl transition duration-300">
+              <div className="flex items-center justify-between"><span className="text-3xl font-black text-orange-500">{n}</span><span className="w-10 h-1 rounded-full bg-orange-500 group-hover:w-16 transition-all" /></div>
+              <h3 className="mt-5 text-xl font-extrabold text-slate-950">{title}</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">{desc}</p>
+            </article>)}
+          </div>
+          <div className="rounded-[2rem] bg-slate-950 text-white p-7 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-5"><div className="text-xs font-bold uppercase tracking-[.2em] text-orange-300">A different scorecard</div><h3 className="mt-3 text-3xl font-black">Don't ask only, “What did you learn?”</h3><p className="mt-3 text-slate-300">Ask what you can now demonstrate—with evidence.</p></div>
+            <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-3">{["Explain a concept","Write working code","Solve an unfamiliar problem","Build an application","Test and deploy","Present and defend a solution"].map((x,i)=><div key={x} className="rounded-2xl border border-white/10 bg-white/5 p-4"><div className="text-orange-400 font-black">0{i+1}</div><div className="mt-2 text-sm font-bold">{x}</div></div>)}</div>
+          </div>
+        </div>
+      </section>
+
+      {/* TRANSFORMATION & LEARNING EXPERIENCE */}
+      <section id="transformation" className="py-20 bg-slate-950 text-white border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="max-w-3xl"><span className="text-xs font-extrabold uppercase tracking-[.2em] text-orange-300">The transformation journey</span><h2 className="mt-3 text-3xl sm:text-5xl font-black">Transform your foundation, skills and ability to perform.</h2><p className="mt-4 text-slate-300 text-lg">A connected journey: Learn → Explore → Build → Research → Innovate → Excel.</p></div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {[
+              ["LEARN","Build strong foundations","Core CSE, mathematics, coding, software engineering and the eight AI skill pillars."],
+              ["EXPLORE","Develop curiosity and judgement","Explore tools, research, datasets, problem statements and emerging technologies; learn when and why to use them."],
+              ["BUILD","Become an engineer who ships","Design, code, integrate, test, document and deploy practical solutions with a visible portfolio."],
+              ["RESEARCH","Think beyond the obvious","Study literature, identify gaps, form hypotheses, run experiments and communicate findings responsibly."],
+              ["INNOVATE","Turn problems into opportunities","Explore product ideas, customer needs, value propositions, prototypes and validation plans."],
+              ["EXCEL","Demonstrate professional readiness","Collaborate, communicate, present, teach, practise interviews and prepare for industry environments."],
+            ].map(([tag,title,desc],i)=><button key={tag} onClick={()=>setActiveTransformation(i)} className={`text-left rounded-3xl p-6 border transition ${activeTransformation===i?"bg-white text-slate-950 border-orange-400 shadow-2xl shadow-orange-950/20":"bg-white/5 text-white border-white/10 hover:bg-white/10"}`}><div className={`text-xs font-black tracking-[.2em] ${activeTransformation===i?"text-orange-600":"text-orange-300"}`}>0{i+1} / {tag}</div><div className="mt-3 text-xl font-extrabold">{title}</div><p className={`mt-2 text-sm leading-relaxed ${activeTransformation===i?"text-slate-600":"text-slate-300"}`}>{desc}</p><div className={`mt-5 text-xs font-bold ${activeTransformation===i?"text-orange-600":"text-orange-300"}`}>Selected journey stage ↗</div></button>)}
+          </div>
+          <div className="rounded-3xl border border-orange-400/30 bg-gradient-to-r from-orange-500/15 to-indigo-500/10 p-6 sm:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-5"><div><div className="text-xs uppercase tracking-[.2em] text-orange-300 font-bold">The capability ladder</div><div className="mt-2 text-2xl sm:text-3xl font-black">Understand → Implement → Collaborate → Explain → Teach → Create Value</div></div><a href="#ecosystem" className="shrink-0 rounded-xl bg-orange-500 hover:bg-orange-400 text-slate-950 font-extrabold px-5 py-3 text-sm transition">Explore the framework ↓</a></div>
+          <div className="grid lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-4"><div className="text-xs uppercase tracking-[.2em] text-cyan-300 font-bold">Six-way learning method</div><h3 className="mt-3 text-3xl font-black">Learning happens in more than one way.</h3><p className="mt-3 text-slate-300 text-sm">Students repeatedly practise, discuss, explain and apply—not just watch a lecture.</p></div>
+            <div className="lg:col-span-8"><div className="flex flex-wrap gap-2">{["Skill Training","Assignments & Projects","Peer Learning","Presentation","Teaching & Mentoring","Business Development"].map((x,i)=><button key={x} onClick={()=>setActiveLearningWay(i)} className={`px-3 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${activeLearningWay===i?"bg-cyan-300 text-slate-950 border-cyan-200":"bg-white/5 border-white/10 text-slate-200 hover:bg-white/10"}`}>{x}</button>)}</div><div className="mt-4 rounded-2xl bg-white text-slate-950 p-6"><div className="text-xs font-black text-cyan-700">METHOD 0{activeLearningWay+1}</div><h4 className="mt-2 text-2xl font-black">{["Skill Training","Assignments & Projects","Peer-to-Peer Learning","Presentation","Teaching & Mentoring","Business Development"][activeLearningWay]}</h4><p className="mt-2 text-slate-600 leading-relaxed">{["Expert-led concept learning, live coding, mathematical understanding, architecture and practical demonstrations.","Solve coding assignments, implement algorithms, work with datasets and develop practical applications.","Discuss concepts, compare approaches, solve problems collaboratively and review one another's work.","Explain concepts, demonstrate applications, defend technical decisions and present solutions.","Teach selected concepts to peers, conduct demonstrations and mentor junior learners.","Understand customers, explore business opportunities, pitch solutions and learn how technology creates value."][activeLearningWay]}</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      {/* TRAINER PROFILE */}
+      <section id="trainer" className="py-20 bg-white border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mb-10"><span className="text-xs font-extrabold uppercase tracking-[.2em] text-orange-600">Learn with industry perspective</span><h2 className="mt-3 text-3xl sm:text-5xl font-black text-slate-950">Meet your industry mentor.</h2><p className="mt-4 text-slate-600 text-lg">Leadership and teaching experience that connects engineering practice, emerging AI and career development.</p></div>
+          <div className="grid lg:grid-cols-12 gap-7 items-stretch">
+            <div className="lg:col-span-5 rounded-[2rem] bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white p-8 sm:p-10 relative overflow-hidden">
+              <div className="absolute -right-12 -top-12 w-56 h-56 rounded-full border-[30px] border-orange-500/10"/><div className="relative">
+                <div className="w-24 h-24 rounded-3xl bg-gradient-to-br from-orange-400 to-amber-300 text-slate-950 flex items-center justify-center text-3xl font-black shadow-xl">SA</div>
+                <div className="mt-7 text-xs uppercase tracking-[.2em] text-orange-300 font-bold">Founder & CEO • PragyanAI</div>
+                <h3 className="mt-2 text-3xl sm:text-4xl font-black">Dr. Sateesh Ambesange</h3>
+                <p className="mt-3 text-slate-300 leading-relaxed">Technology leader and educator with 25+ years of industry experience across product and technology environments.</p>
+                <div className="mt-6 flex flex-wrap gap-2">{["NITK","Intel","Samsung","Philips","SanDisk"].map(x=><span key={x} className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold">{x}</span>)}</div><div className="mt-4 rounded-2xl bg-white/5 border border-white/10 p-4"><div className="text-xs uppercase tracking-wider text-cyan-300 font-bold">Leadership & strategy learning</div><p className="mt-2 text-sm text-slate-200">Stanford Ignite • SLP Fellow • IIMA Business Strategy Communication</p></div>
+                <a href={CONTACT.waLink} target="_blank" rel="noreferrer" className="inline-flex mt-8 rounded-xl bg-orange-500 hover:bg-orange-400 text-slate-950 font-extrabold px-5 py-3 text-sm transition">Connect with the mentor ↗</a>
+              </div>
+            </div>
+            <div className="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+              <article className="rounded-3xl border border-slate-200 p-6"><div className="text-2xl">🏢</div><h4 className="mt-3 font-extrabold text-lg">Industry experience</h4><p className="mt-2 text-sm text-slate-600 leading-relaxed">Experience across Intel, Samsung, Philips and SanDisk—bringing product, engineering and technology perspectives into learning.</p></article>
+              <article className="rounded-3xl border border-slate-200 p-6"><div className="text-2xl">🎓</div><h4 className="mt-3 font-extrabold text-lg">University teaching</h4><p className="mt-2 text-sm text-slate-600 leading-relaxed">Recognised as a resource person for Generative AI and Large Language Models in a six-month certificate course at JNTU Hyderabad (2024–25).</p></article>
+              <article className="rounded-3xl border border-slate-200 p-6"><div className="text-2xl">🛡️</div><h4 className="mt-3 font-extrabold text-lg">National-level faculty development</h4><p className="mt-2 text-sm text-slate-600 leading-relaxed">Contributed to the Generative AI in Cyber Security FDP organised through the E&ICT Academy, IIT Guwahati, under the MeitY-supported programme (June 2026).</p></article>
+              <article className="rounded-3xl border border-slate-200 p-6"><div className="text-2xl">🧭</div><h4 className="mt-3 font-extrabold text-lg">What this means for learners</h4><p className="mt-2 text-sm text-slate-600 leading-relaxed">A focus on connecting concepts to engineering decisions, product thinking, problem-solving, research discipline and professional communication.</p></article>
+              <div className="sm:col-span-2 rounded-3xl bg-orange-50 border border-orange-100 p-6"><div className="font-extrabold text-slate-950">A mentor-led learning philosophy</div><p className="mt-2 text-sm text-slate-700">The goal is not to memorise frameworks. It is to understand trade-offs, select appropriate tools, build responsibly and explain why a solution works.</p><div className="mt-3 text-xs text-slate-500">Credentials and teaching engagements are presented as profile highlights; individual mentoring allocation and session schedules are subject to the cohort plan.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* HOW THE PROGRAM RUNS */}
+      <section id="how-program-runs" className="py-20 bg-slate-950 text-white border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="max-w-3xl">
+            <span className="text-xs font-extrabold uppercase tracking-[.2em] text-orange-300">Inside the learning experience</span>
+            <h2 className="mt-3 text-3xl sm:text-5xl font-black">How the program actually runs.</h2>
+            <p className="mt-4 text-slate-300 text-lg leading-relaxed">A structured, practice-intensive journey where students learn concepts, implement them, receive feedback and turn learning into demonstrable work.</p>
+          </div>
+          <div className="grid lg:grid-cols-12 gap-7 items-start">
+            <div className="lg:col-span-5 rounded-[2rem] bg-white/5 border border-white/10 p-6">
+              <div className="text-xs uppercase tracking-[.2em] text-cyan-300 font-bold">Interactive learning cycle</div>
+              <div className="mt-5 space-y-2">
+                {[
+                  ["01","Expert-led concept sessions","Understand fundamentals, mathematics, coding principles and architecture."],
+                  ["02","Intensive hands-on labs","Work through guided coding, notebooks, tools, datasets and implementation exercises."],
+                  ["03","Coding assignments & reviews","Practise independently, debug, improve code quality and demonstrate understanding."],
+                  ["04","Projects & engineering practice","Integrate components into APIs, applications, AI solutions and deployed demos."],
+                  ["05","Mentoring & communication","Discuss decisions, review work, present demos and explain technical trade-offs."],
+                  ["06","Industry & career application","Apply learning through hackathons, research exploration, MVPs, portfolio and interview preparation."]
+                ].map(([n,t,d],i)=><button key={n} onClick={()=>setActiveProgramStep(i)} className={`w-full text-left rounded-2xl border p-4 transition ${activeProgramStep===i?"bg-white text-slate-950 border-orange-300 shadow-lg":"bg-white/5 border-white/10 hover:bg-white/10"}`}><div className="flex items-center gap-3"><span className={`w-9 h-9 rounded-xl flex items-center justify-center font-black ${activeProgramStep===i?"bg-orange-500 text-white":"bg-cyan-400/15 text-cyan-200"}`}>{n}</span><span className="font-extrabold">{t}</span><span className="ml-auto">›</span></div>{activeProgramStep===i&&<p className="mt-3 pl-12 text-sm leading-relaxed text-slate-600">{d}</p>}</button>)}
+              </div>
+            </div>
+            <div className="lg:col-span-7 space-y-5">
+              <div className="rounded-[2rem] bg-gradient-to-br from-cyan-500/15 to-indigo-500/15 border border-cyan-300/20 p-6 sm:p-8">
+                <div className="text-xs uppercase tracking-[.2em] text-cyan-200 font-bold">The 6 + 6 month structure</div>
+                <div className="grid sm:grid-cols-2 gap-4 mt-5">
+                  <div className="rounded-2xl bg-white text-slate-950 p-5"><div className="text-orange-600 text-xs font-black uppercase">Phase 1 • Months 1–6</div><h3 className="mt-2 text-2xl font-black">Intensive AI Engineering</h3><ul className="mt-4 space-y-2 text-sm text-slate-700">{["Core programming & CSE foundations","Expert-led sessions and practical labs","Assignments, coding and mini-projects","AI skill pillars and advanced domains","Project reviews and technical presentations"].map(x=><li key={x} className="flex gap-2"><span className="text-emerald-600 font-black">✓</span>{x}</li>)}</ul></div>
+                  <div className="rounded-2xl bg-orange-50 text-slate-950 p-5"><div className="text-orange-700 text-xs font-black uppercase">Phase 2 • Months 7–12</div><h3 className="mt-2 text-2xl font-black">Internship & Career Acceleration</h3><ul className="mt-4 space-y-2 text-sm text-slate-700">{["Domain-focused real-world projects","MVP development and deployment","Research exploration and paper development","Industry problem statements and expert sessions","Portfolio, interview and placement preparation"].map(x=><li key={x} className="flex gap-2"><span className="text-emerald-600 font-black">✓</span>{x}</li>)}</ul></div>
+                </div>
+                <p className="mt-4 text-xs text-slate-400">The exact timetable, delivery mode, mentor allocation and internship terms are confirmed in the cohort calendar and student agreement.</p>
+              </div>
+              <div className="grid sm:grid-cols-3 gap-3">
+                {[["Learn","Concepts, live explanation and examples"],["Practise","Code, datasets, labs and assignments"],["Prove","Projects, demos, reviews and portfolio"]].map(([t,d],i)=><div key={t} className="rounded-2xl border border-white/10 bg-white/5 p-5"><div className="text-orange-300 text-xs font-black">0{i+1}</div><div className="mt-2 text-xl font-black">{t}</div><p className="mt-2 text-sm text-slate-300">{d}</p></div>)}
+              </div>
+            </div>
+          </div>
+          <div className="overflow-hidden rounded-3xl border border-white/10 bg-white"><img src="/how-program-runs.png" alt="PragyanAI six-step program learning cycle infographic" className="w-full h-auto" loading="lazy" /></div>
+        </div>
+      </section>
+
+      {/* QUALITY OF EDUCATION */}
+      <section id="quality-education" className="py-20 bg-gradient-to-br from-white via-cyan-50 to-orange-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="max-w-3xl"><span className="text-xs font-extrabold uppercase tracking-[.2em] text-orange-600">Quality is in the learning process</span><h2 className="mt-3 text-3xl sm:text-5xl font-black text-slate-950">Quality education. Not passive video watching.</h2><p className="mt-4 text-slate-600 text-lg">The learning experience is designed around expert explanation, intensive implementation, frequent feedback and evidence of individual progress.</p></div>
+          <div className="grid lg:grid-cols-12 gap-7 items-stretch">
+            <div className="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+              {[
+                ["Expert-led instruction","Learn from experienced practitioners and subject experts who connect concepts to real engineering situations."],
+                ["Intensive hands-on sessions","Spend substantial learning time coding, experimenting, debugging, using datasets and implementing solutions."],
+                ["Concept-first teaching","Build the why behind algorithms, models, mathematics and architectures—not only the steps to run a tool."],
+                ["Continuous assessment","Use coding tasks, quizzes, code reviews, presentations and project demonstrations to identify gaps."],
+                ["Mentoring and feedback","Get direction on problem-solving, project choices, technical communication and improvement priorities."],
+                ["Portfolio-driven learning","Capture evidence through repositories, demos, documentation, experiment reports and presentations."]
+              ].map(([t,d],i)=><article key={t} className="rounded-3xl bg-white border border-slate-200 p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition"><div className="w-11 h-11 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl font-black">{["★","⌘","◎","✓","↗","▣"][i]}</div><h3 className="mt-4 text-lg font-extrabold text-slate-950">{t}</h3><p className="mt-2 text-sm leading-relaxed text-slate-600">{d}</p></article>)}
+            </div>
+            <div className="lg:col-span-5 rounded-[2rem] bg-slate-950 text-white p-7 sm:p-8">
+              <div className="text-xs uppercase tracking-[.2em] text-orange-300 font-bold">Explore our quality commitments</div>
+              <div className="mt-5 flex flex-wrap gap-2">{["Teaching","Practice","Assessment","Mentoring"].map((x,i)=><button key={x} onClick={()=>setActiveQualityFocus(i)} className={`px-3 py-2 rounded-xl text-xs font-extrabold border ${activeQualityFocus===i?"bg-orange-500 text-slate-950 border-orange-400":"bg-white/5 text-slate-200 border-white/10"}`}>{x}</button>)}</div>
+              <div className="mt-5 rounded-2xl bg-white text-slate-950 p-6 min-h-52">
+                <div className="text-xs uppercase tracking-wider font-black text-orange-600">QUALITY DIMENSION 0{activeQualityFocus+1}</div>
+                <h3 className="mt-2 text-2xl font-black">{["Teaching","Practice","Assessment","Mentoring"][activeQualityFocus]}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">{[
+                  "Structured explanations, concept breakdowns, worked examples, architecture discussions and expert-led demonstrations.",
+                  "Guided labs, coding assignments, datasets, debugging, mini-projects and end-to-end solution development.",
+                  "Frequent checkpoints, coding evaluations, project demonstrations, peer reviews and actionable feedback.",
+                  "Guidance on technical choices, learning gaps, project direction, research questions and career preparation."
+                ][activeQualityFocus]}</p>
+              </div>
+              <div className="mt-5 space-y-3 text-sm text-slate-300">{["Clear learning objectives","Practical implementation evidence","Review and improvement cycles","Professional standards and ownership"].map(x=><div key={x} className="flex gap-3"><span className="text-emerald-400 font-black">✓</span>{x}</div>)}</div>
+            </div>
+          </div>
+          <div className="rounded-3xl bg-white border border-slate-200 p-5 sm:p-7 grid sm:grid-cols-3 gap-5 text-center">
+            <div><div className="text-3xl font-black text-orange-600">Expert-led</div><p className="mt-1 text-sm text-slate-600">Concepts, context and engineering guidance</p></div>
+            <div><div className="text-3xl font-black text-cyan-700">Hands-on</div><p className="mt-1 text-sm text-slate-600">Labs, code, datasets and project work</p></div>
+            <div><div className="text-3xl font-black text-indigo-700">Evidence-led</div><p className="mt-1 text-sm text-slate-600">Assessment, feedback and portfolio outcomes</p></div>
+          </div>
+          <div className="rounded-3xl overflow-hidden shadow-xl border border-slate-200"><img src="/quality-education.png" alt="PragyanAI AI engineering program overview and quality framework" className="w-full h-auto" loading="lazy" /></div>
+        </div>
+      </section>
+
+      {/* PROGRAM FLYERS */}
+      <section id="flyers" className="py-20 bg-white border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="max-w-3xl"><span className="text-xs font-extrabold uppercase tracking-[.2em] text-orange-600">Explore visually</span><h2 className="mt-3 text-3xl sm:text-5xl font-black text-slate-950">See the program. Understand the journey.</h2><p className="mt-4 text-slate-600 text-lg">Explore the program overview and the future-engineer development framework. Open either flyer for a closer look.</p></div>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[["/future-engineer.webp","Future Engineer Development Framework","How the program builds engineering, research, communication, leadership and value-creation capabilities."],["/six-months-program.webp","6 + 6 Month AI Engineering Program","The learning-to-industry pathway, program highlights, career tracks and key deliverables."]].map(([src,title,desc])=><article key={src} className="group rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm hover:shadow-xl transition"><a href={src} target="_blank" rel="noreferrer"><img src={src} alt={title} className="w-full h-auto transition duration-500 group-hover:scale-[1.015]" loading="lazy" /></a><div className="p-5"><h3 className="font-extrabold text-lg text-slate-950">{title}</h3><p className="mt-2 text-sm text-slate-600">{desc}</p><a href={src} target="_blank" rel="noreferrer" className="inline-flex mt-4 text-sm font-extrabold text-orange-600 hover:text-orange-700">Open full-size flyer ↗</a></div></article>)}
+          </div>
+        </div>
+      </section>
+
+      {/* BEYOND PLACEMENT — STUDENT AND PARENT PITCH */}
+      <section id="outcomes" className="py-20 bg-gradient-to-br from-orange-50 via-white to-indigo-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="text-center max-w-3xl mx-auto"><span className="text-xs font-extrabold uppercase tracking-[.2em] text-orange-600">The bigger outcome</span><h2 className="mt-3 text-3xl sm:text-5xl font-black text-slate-950">Not just skill. Not just a job. <span className="text-orange-600">A stronger professional identity.</span></h2><p className="mt-4 text-slate-600 text-lg">Build the ability to contribute, communicate, create and keep growing as technology changes.</p></div>
+          <div className="flex justify-center gap-2"><button onClick={()=>setActiveAudience("students")} className={`px-5 py-3 rounded-xl text-sm font-extrabold transition ${activeAudience==="students"?"bg-slate-950 text-white":"bg-white text-slate-700 border border-slate-200"}`}>For Students</button><button onClick={()=>setActiveAudience("parents")} className={`px-5 py-3 rounded-xl text-sm font-extrabold transition ${activeAudience==="parents"?"bg-slate-950 text-white":"bg-white text-slate-700 border border-slate-200"}`}>For Parents</button><button onClick={()=>setActiveAudience("employers")} className={`px-5 py-3 rounded-xl text-sm font-extrabold transition ${activeAudience==="employers"?"bg-slate-950 text-white":"bg-white text-slate-700 border border-slate-200"}`}>For Employers</button></div>
+          <div className="rounded-[2rem] bg-slate-950 text-white p-7 sm:p-10 grid lg:grid-cols-12 gap-8 items-center shadow-2xl">
+            <div className="lg:col-span-5"><div className="text-xs uppercase tracking-[.2em] text-orange-300 font-bold">{activeAudience==="students"?"Your next chapter":activeAudience==="parents"?"A considered education decision":"A stronger early-career talent signal"}</div><h3 className="mt-3 text-3xl font-black">{activeAudience==="students"?"Become someone who can do the work.":activeAudience==="parents"?"Look beyond the certificate and the placement headline.":"See the work. Understand the thinking. Evaluate the capability."}</h3><p className="mt-4 text-slate-300 leading-relaxed">{activeAudience==="students"?"Build a body of work that helps you discuss your decisions, demonstrate your contribution and approach unfamiliar challenges with confidence.":activeAudience==="parents"?"Evaluate the learning process, mentor access, assessment evidence, project expectations and career support—not only brochures or salary claims.":"A portfolio-led learning model can help candidates explain their contribution through code, demos, documentation, experiments and presentations."}</p></div>
+            <div className="lg:col-span-7 grid sm:grid-cols-2 gap-3">{(activeAudience==="students"?["Technical confidence","Problem-solving under ambiguity","A credible project portfolio","Research and innovation mindset","Communication and presentation","Career adaptability"]:activeAudience==="parents"?["Structured 6 + 6 month journey","Visible assignments and reviews","Multiple dimensions of development","Research and product exposure","Mentor and industry context","Transparent expectations and effort"]:["GitHub repositories and code","Live demos and deployments","Architecture and technical documentation","Research and experiment reports","Teamwork and presentation evidence","Interview and problem-solving practice"]).map((x,i)=><div key={x} className="rounded-2xl bg-white/5 border border-white/10 p-4"><div className="text-orange-300 text-xs font-black">0{i+1}</div><div className="mt-2 font-bold text-sm">{x}</div></div>)}</div>
+          </div>
+          <div className="grid md:grid-cols-3 gap-4">{[["Research & IP awareness","Learn literature review, research-gap analysis, novelty and prior-art exploration, reproducible experiments, documentation, publication ethics and IP awareness. Patent filing and publication depend on originality, review and applicable processes."],["Product & startup exploration","Develop problem statements, customer personas, value propositions, prototypes, customer discovery, market validation and business-model hypotheses."],["Professional readiness","Practise collaboration, clear written and verbal communication, ownership, time management, technical interviews, system design and explaining your work."]].map(([t,d])=><article key={t} className="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm"><h4 className="font-extrabold text-lg text-slate-950">{t}</h4><p className="mt-2 text-sm leading-relaxed text-slate-600">{d}</p></article>)}</div>
+          <div className="rounded-2xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-950"><strong>Important:</strong> Research papers, patents, startup launches, products and job offers are not guaranteed outcomes. The program is designed to develop the process, skills and evidence needed to pursue them; results depend on learner effort, originality, evaluation, market validation and external decisions.</div>
+          <div className="text-center"><a href="#apply" className="inline-flex rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-extrabold px-7 py-4 shadow-lg transition">Discuss your career goals with PragyanAI →</a></div>
         </div>
       </section>
 
