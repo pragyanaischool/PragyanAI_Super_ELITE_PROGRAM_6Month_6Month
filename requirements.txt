@@ -1,0 +1,35 @@
+fastapi==0.115.6
+
+uvicorn==0.34.0
+
+python-dotenv==0.19.2
+
+requests==2.32.3
+
+pydantic==2.10.4
+
+
+
+# LangChain + Groq + Local FAISS Vector Store
+
+langchain==0.3.14
+
+langchain-core==0.3.29
+
+langchain-community==0.3.14
+
+langchain-text-splitters==0.3.4
+
+langchain-groq==0.2.3
+
+pypdf==5.1.0
+
+faiss-cpu==1.9.0.post1
+
+sentence-transformers==3.3.1
+
+
+
+# Daily Multi-Sheet Excel Writer
+
+openpyxl==3.1.5
