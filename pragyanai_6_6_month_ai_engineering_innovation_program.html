@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PragyanAI | 6+6 Month AI Engineering & Innovation Program — Grow with Gyan</title>
+    <meta name="description" content="From Learning AI to Building AI. PragyanAI's 6+6 Month AI Engineering & Innovation Program combines 8 AI skill pillars, 600+ activities, 6 mandatory deliverables, research papers, and startup MVPs.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0B1120',
+                            indigo: '#1E1B4B',
+                            orange: '#F97316',
+                            amber: '#EA580C',
+                            blue: '#2563EB',
+                            cyan: '#06B6D4',
+                            slate: '#F8FAFC',
+                        }
+                    },
+                    boxShadow: {
+                        'glow': '0 0 40px -10px rgba(249, 115, 22, 0.35)',
+                        'glow-blue': '0 0 40px -10px rgba(37, 99, 235, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Minimal Custom Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .hero-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes eqBar {
+            0%, 100% { height: 25%; }
+            50% { height: 100%; }
+        }
+        .eq-bar {
+            animation: eqBar 1.1s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-orange-500 selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- NAVIGATION BAR                                                        -->
+    <!-- ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-brand-navy/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Brand Logo (Uses Netlify/GitHub PragyanAI_Transperent.png with GitHub Raw & Inline Fallbacks) -->
+                <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="bg-white rounded-xl px-2.5 py-1.5 shadow-sm border border-white/20 flex items-center">
+                        <img
+                            src="./PragyanAI_Transperent.png"
+                            data-github-src="https://raw.githubusercontent.com/pragyanaischool/PragyanAI_Super_ELITE_PROGRAM_6Month_6Month/main/PragyanAI_Transperent.png"
+                            alt="PragyanAI - Grow with Gyan"
+                            class="h-8 sm:h-9 w-auto object-contain"
+                            onerror="if(!this.dataset.triedGh){this.dataset.triedGh='1';this.src=this.dataset.githubSrc;}else{this.style.display='none';this.nextElementSibling.style.display='flex';}"
+                        >
+                        <!-- Inline Fallback Logo matching PragyanAI Brand Identity -->
+                        <div class="hidden items-center gap-1.5">
+                            <span class="bg-[#150C38] text-white font-black tracking-wider text-sm sm:text-base px-2 py-0.5 rounded-md">PRΛ<span class="text-[#FF4D00]">G</span>YΛN</span>
+                            <span class="bg-[#FF4D00] text-white font-black text-sm sm:text-base px-1.5 py-0.5 rounded-md">ΛI</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+                    <a href="#media-hub" class="hover:text-white transition">Video & PDFs</a>
+                    <a href="#architecture" class="hover:text-white transition">6+6 Program</a>
+                    <a href="#framework" class="hover:text-white transition">6×100+ Ecosystem</a>
+                    <a href="#curriculum" class="hover:text-white transition">8 Skills</a>
+                    <a href="#rag-assistant" class="hover:text-orange-400 text-orange-300 font-semibold transition flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-orange-400 animate-pulse"></span>
+                        Ask AI (RAG)
+                    </a>
+                    <a href="#pricing" class="hover:text-white transition">Founding Batch</a>
+                </nav>
+
+                <!-- Desktop CTA Buttons -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#resources" class="text-sm font-semibold text-slate-200 hover:text-orange-400 transition px-3 py-2">NotebookLM</a>
+                    <a href="#apply" class="inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-glow transition transform hover:-translate-y-0.5">
+                        Apply Now
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition">
+                    <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-navy border-b border-white/10 px-4 pt-2 pb-6 space-y-2">
+            <a href="#media-hub" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">Video, Audio & PDF Downloads</a>
+            <a href="#rag-assistant" class="mobile-nav-link block px-4 py-3 rounded-xl text-orange-300 bg-orange-500/10 border border-orange-500/20 font-semibold">Ask PragyanAI RAG Assistant</a>
+            <a href="#architecture" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">6+6 Month Architecture</a>
+            <a href="#framework" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">6×100+ Learning Framework</a>
+            <a href="#curriculum" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">8 Skill Pillars & 12 Domains</a>
+            <a href="#careers" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">8 High-Impact Job Roles</a>
+            <a href="#founder" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">Founder & Recognition</a>
+            <a href="#pricing" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">Founding Batch & ROI</a>
+            <a href="#resources" class="mobile-nav-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/10 font-medium">Interactive NotebookLM Guides</a>
+            <a href="#apply" class="mobile-nav-link block text-center mt-3 bg-gradient-to-r from-orange-500 to-amber-600 text-white font-semibold px-4 py-3 rounded-xl">Apply for Founding Batch</a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- HERO SECTION                                                          -->
+    <!-- ===================================================================== -->
+    <section id="top" class="relative bg-brand-navy text-white pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden hero-grid">
+        <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-orange-500/20 rounded-full blur-3xl"></div>
+        <div class="pointer-events-none absolute top-1/3 -right-24 w-[28rem] h-[28rem] bg-blue-600/20 rounded-full blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-white/15 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-orange-300">
+                        <span class="w-2 h-2 rounded-full bg-orange-400 animate-pulse"></span>
+                        Founding Batch (First 100 Seats) • DPIIT Startup India & Startup Karnataka Recognized
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
+                        Don't Just Learn AI. <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-400 to-cyan-400">Build, Research & Innovate</span> With AI.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                        The <strong class="text-white">6+6 Month AI Engineering & Innovation Program</strong> transforms graduates and aspiring engineers from passive learners into industry-ready builders, researchers, and startup creators through our <strong class="text-orange-300">30:70 Theory-to-Practice</strong> and <strong class="text-white">6×100+ Ecosystem</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-2 pt-1">
+                        <span class="px-3 py-1 rounded-lg bg-orange-500/15 border border-orange-500/30 text-orange-300 text-xs font-bold tracking-wider">01 LEARN</span>
+                        <span class="text-slate-500">→</span>
+                        <span class="px-3 py-1 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-300 text-xs font-bold tracking-wider">02 EXPLORE</span>
+                        <span class="text-slate-500">→</span>
+                        <span class="px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold tracking-wider">03 BUILD</span>
+                        <span class="text-slate-500">→</span>
+                        <span class="px-3 py-1 rounded-lg bg-purple-500/15 border border-purple-500/30 text-purple-300 text-xs font-bold tracking-wider">04 RESEARCH</span>
+                        <span class="text-slate-500">→</span>
+                        <span class="px-3 py-1 rounded-lg bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs font-bold tracking-wider">05 INNOVATE</span>
+                        <span class="text-slate-500">→</span>
+                        <span class="px-3 py-1 rounded-lg bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-xs font-bold tracking-wider">06 EXCEL</span>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-3">
+                        <a href="#apply" class="inline-flex justify-center items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold px-6 py-4 rounded-2xl shadow-glow transition transform hover:-translate-y-0.5 text-sm sm:text-base">
+                            Reserve Founding Batch Seat
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        </a>
+                        <a href="#media-hub" class="inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-6 py-4 rounded-2xl transition text-sm sm:text-base">
+                            <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            Watch Video & Download PDFs
+                        </a>
+                        <a href="#rag-assistant" class="inline-flex justify-center items-center gap-2 bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/30 text-cyan-200 font-semibold px-6 py-4 rounded-2xl transition text-sm sm:text-base">
+                            <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                            Ask Document AI
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Program Snapshot Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/5 backdrop-blur-xl border border-white/15 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-widest text-orange-400">Program At A Glance</p>
+                                <h2 class="text-xl font-bold text-white mt-1">10X Capability Architecture</h2>
+                            </div>
+                            <span class="px-3 py-1 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">6 + 6 Months</span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-2xl sm:text-3xl font-black text-orange-400">1,000+</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Learning Hours</div>
+                                <div class="text-[11px] text-slate-400 mt-0.5">vs 200–500 typical</div>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-2xl sm:text-3xl font-black text-cyan-400">600+</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">6×100+ Activities</div>
+                                <div class="text-[11px] text-slate-400 mt-0.5">Concepts, Tools, Projects</div>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-2xl sm:text-3xl font-black text-emerald-400">500+</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Hands-On Labs</div>
+                                <div class="text-[11px] text-slate-400 mt-0.5">70% Practice Model</div>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-2xl sm:text-3xl font-black text-purple-400">6 × 6</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">Mandatory Outcomes</div>
+                                <div class="text-[11px] text-slate-400 mt-0.5">MVPs, Papers, Hackathons</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-orange-500/15 to-blue-600/15 border border-white/10 rounded-2xl p-4 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs text-slate-300">Industry Salary Potential</p>
+                                <p class="text-lg font-extrabold text-white">₹6 LPA – ₹25 LPA</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-xs text-orange-300">Founding Batch Fee</p>
+                                <p class="text-lg font-extrabold text-orange-400">₹50K + ₹50K*</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Credibility & Ecosystem Strip -->
+            <div class="mt-16 pt-8 border-t border-white/10">
+                <p class="text-center text-xs font-semibold uppercase tracking-widest text-slate-400 mb-6">Recognized & Connected Across Premier Innovation Ecosystems</p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-center">
+                    <div class="bg-white/5 border border-white/10 rounded-xl py-3 px-3 text-xs font-semibold text-slate-200">DPIIT Startup India</div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl py-3 px-3 text-xs font-semibold text-slate-200">Startup Karnataka</div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl py-3 px-3 text-xs font-semibold text-slate-200">Elevate Winner</div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl py-3 px-3 text-xs font-semibold text-slate-200">NASSCOM 10,000 Startups</div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl py-3 px-3 text-xs font-semibold text-slate-200">IIT Guwahati E&ICT</div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl py-3 px-3 text-xs font-semibold text-slate-200">IIMB NSRCEL & Stanford Seed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- VIDEO OVERVIEW, AUDIO PODCAST & OFFICIAL PDF DOWNLOADS HUB            -->
+    <!-- ===================================================================== -->
+    <section id="media-hub" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-orange-600 bg-orange-100 px-3 py-1.5 rounded-full">Watch • Listen • Download</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">Program Video, Audio Deep-Dive & Official Brochures</h2>
+                <p class="text-slate-600 mt-3 text-base">Experience the PragyanAI 6+6 Month AI Engineering & Innovation Program through our official video walkthrough, audio briefing, and complete downloadable PDF decks.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 mb-10">
+                <!-- Video Player Card -->
+                <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-md flex flex-col">
+                    <div class="p-5 sm:p-6 border-b border-slate-100 flex items-center justify-between gap-4">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            </span>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-red-600">Official Video Presentation</span>
+                                <h3 class="text-lg font-bold text-slate-900">PragyanAI 6+6 Month Program Walkthrough</h3>
+                            </div>
+                        </div>
+                        <a href="https://youtu.be/Kk7CxtadiCQ" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-500 hover:text-orange-600 transition shrink-0 flex items-center gap-1">
+                            YouTube
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                    <div class="relative w-full aspect-video bg-slate-950">
+                        <iframe
+                            class="absolute inset-0 w-full h-full"
+                            src="https://www.youtube.com/embed/Kk7CxtadiCQ?rel=0"
+                            title="PragyanAI Program Video Overview"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Audio Overview Card -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-brand-navy to-brand-indigo text-white rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between border border-white/10">
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 text-xs font-bold uppercase tracking-wider">Audio Briefing</span>
+                            <div class="flex items-end gap-1 h-5">
+                                <span class="w-1 bg-orange-400 rounded-full eq-bar" style="animation-delay: 0s;"></span>
+                                <span class="w-1 bg-cyan-400 rounded-full eq-bar" style="animation-delay: 0.2s;"></span>
+                                <span class="w-1 bg-orange-400 rounded-full eq-bar" style="animation-delay: 0.4s;"></span>
+                                <span class="w-1 bg-cyan-400 rounded-full eq-bar" style="animation-delay: 0.1s;"></span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black text-white">Audio Deep-Dive: How PragyanAI Works</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1.5">Listen to an engaging audio explanation of our 6×100+ ecosystem, 30:70 practice model, and career roadmap on the go.</p>
+                        </div>
+
+                        <div class="relative w-full aspect-video rounded-2xl overflow-hidden border border-white/15 bg-black shadow-inner">
+                            <iframe
+                                class="absolute inset-0 w-full h-full"
+                                src="https://www.youtube.com/embed/IG-xto0ob44?rel=0"
+                                title="PragyanAI Program Audio Deep-Dive"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <div class="px-6 py-4 bg-white/5 border-t border-white/10 flex items-center justify-between">
+                        <span class="text-xs text-slate-300">Prefer listening in the YouTube app?</span>
+                        <a href="https://youtu.be/IG-xto0ob44" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-orange-400 hover:text-orange-300 transition">
+                            Open Audio Link
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Official GitHub-Hosted PDF Downloads -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- PDF 1 -->
+                <div class="bg-white border border-slate-200 hover:border-orange-400 rounded-3xl p-6 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-orange-50 border border-orange-200 text-orange-600 flex flex-col items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                            <span class="text-[10px] font-black uppercase">PDF</span>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-orange-600">64-Page Complete Pitch Deck</span>
+                            <h4 class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">Passed Out Student Program — Full Pitch</h4>
+                            <p class="text-xs text-slate-600 mt-1">Full 6+6 month architecture, 5 parallel tracks, 6 project levels, founder profile, founding batch fees & ROI.</p>
+                        </div>
+                    </div>
+                    <div class="flex sm:flex-col gap-2 w-full sm:w-auto shrink-0">
+                        <a href="./Passed%20Out%20Student%20Program%20-%20Pitch.pdf" download="PragyanAI-Passed-Out-Student-Program-Pitch.pdf" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-brand-navy hover:bg-slate-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                            Download PDF
+                        </a>
+                        <a href="./Passed%20Out%20Student%20Program%20-%20Pitch.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2.5 rounded-xl transition">
+                            Preview
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PDF 2 -->
+                <div class="bg-white border border-slate-200 hover:border-blue-400 rounded-3xl p-6 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 border border-blue-200 text-blue-600 flex flex-col items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                            <span class="text-[10px] font-black uppercase">PDF</span>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600">21-Page Ecosystem Blueprint</span>
+                            <h4 class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">How Our Program Is Different & Ecosystem</h4>
+                            <p class="text-xs text-slate-600 mt-1">Deep dive into Traditional vs PragyanAI, 6-Way Learning Cycle, 6×100+ Series, 6 Mandatory Deliverables & Evaluation.</p>
+                        </div>
+                    </div>
+                    <div class="flex sm:flex-col gap-2 w-full sm:w-auto shrink-0">
+                        <a href="./PragyanAI%20-%206%20Month%20Plus%206%20Months%20-%20Unique%20Programs.pdf" download="PragyanAI-How-We-Are-Different-Ecosystem.pdf" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                            Download PDF
+                        </a>
+                        <a href="./PragyanAI%20-%206%20Month%20Plus%206%20Months%20-%20Unique%20Programs.pdf" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2.5 rounded-xl transition">
+                            Preview
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- WHY PRAGYANAI: TRADITIONAL VS 10X STRATEGY + 30:70 MODEL              -->
+    <!-- ===================================================================== -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-orange-600 bg-orange-50 px-3 py-1.5 rounded-full">Beyond Conventional Training</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">Why PragyanAI is a 10X Leap Over Traditional Courses</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">We don't measure learning by attendance or certificates. We measure what you can <strong>explain, implement, demonstrate, research, and build</strong>.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
+                    <div class="grid grid-cols-2 bg-brand-navy text-white text-sm font-bold">
+                        <div class="p-4 sm:p-5 border-r border-white/10 text-slate-300">Traditional Training (1X)</div>
+                        <div class="p-4 sm:p-5 text-orange-400">PragyanAI Ecosystem (10X)</div>
+                    </div>
+                    <div class="divide-y divide-slate-200 text-sm">
+                        <div class="grid grid-cols-2">
+                            <div class="p-4 text-slate-500 border-r border-slate-200">Learn programming syntax & watch videos</div>
+                            <div class="p-4 font-semibold text-slate-900 bg-orange-50/40">Engineer complete full-stack AI applications</div>
+                        </div>
+                        <div class="grid grid-cols-2">
+                            <div class="p-4 text-slate-500 border-r border-slate-200">Build 2–5 guided toy projects</div>
+                            <div class="p-4 font-semibold text-slate-900 bg-orange-50/40">Explore 100+ projects across 10+ industries</div>
+                        </div>
+                        <div class="grid grid-cols-2">
+                            <div class="p-4 text-slate-500 border-r border-slate-200">Learn a handful of selected tools</div>
+                            <div class="p-4 font-semibold text-slate-900 bg-orange-50/40">Explore, benchmark & demo 100+ AI tools</div>
+                        </div>
+                        <div class="grid grid-cols-2">
+                            <div class="p-4 text-slate-500 border-r border-slate-200">Read papers passively (if at all)</div>
+                            <div class="p-4 font-semibold text-slate-900 bg-orange-50/40">Identify research gaps & author 6 research papers</div>
+                        </div>
+                        <div class="grid grid-cols-2">
+                            <div class="p-4 text-slate-500 border-r border-slate-200">Minimal Agentic AI or Startup MVP exposure</div>
+                            <div class="p-4 font-semibold text-slate-900 bg-orange-50/40">Build 6 working MVPs & Multi-Agent AI systems</div>
+                        </div>
+                        <div class="grid grid-cols-2">
+                            <div class="p-4 text-slate-500 border-r border-slate-200">Graduate with only a paper certificate</div>
+                            <div class="p-4 font-semibold text-slate-900 bg-orange-50/40">Leave with a verifiable GitHub, Demo & Research Portfolio</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-gradient-to-br from-brand-navy to-brand-indigo text-white rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Pedagogy That Works</span>
+                        <h3 class="text-2xl font-black mt-1">The 30:70 Theory-to-Practice Model</h3>
+                        <p class="text-sm text-slate-300 mt-2">Right knowledge paired with relentless hands-on execution, AI-assisted practice, peer reviews, and mentor guidance.</p>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-2">
+                            <span class="text-blue-300">30% Expert Theory</span>
+                            <span class="text-orange-400">70% Active Practice & Building</span>
+                        </div>
+                        <div class="w-full h-4 bg-white/10 rounded-full overflow-hidden flex">
+                            <div class="w-[30%] bg-blue-500 h-full"></div>
+                            <div class="w-[70%] bg-gradient-to-r from-orange-500 to-amber-400 h-full"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+                            <div class="font-bold text-blue-300 text-sm">30% Theory — Senior & Junior Faculties</div>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">Industry veterans (10+ yrs exp / PhDs) deliver core fundamentals, mathematical intuition, architecture, and real-world case studies.</p>
+                        </div>
+                        <div class="bg-white/10 border border-orange-500/30 rounded-2xl p-4">
+                            <div class="font-bold text-orange-400 text-sm">70% Practice — AI + Peers + Mentors</div>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">Use AI as your daily practice partner, collaborate in peer reviews, receive feedback from engineering mentors, and ship deployed code.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 border-t border-white/10">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">6-Way Learning Progression</p>
+                        <p class="text-xs sm:text-sm font-semibold text-white">Understand → Implement → Collaborate → Explain → Teach → Create Value</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6 + 6 MONTH PROGRAM ARCHITECTURE & 6 LEVELS OF PROJECTS               -->
+    <!-- ===================================================================== -->
+    <section id="architecture" class="py-20 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1.5 rounded-full">Structured 12-Month Journey</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">The 6 + 6 Month Learning-to-Industry Architecture</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">Two connected phases: master deep technical foundations first, then prove your capability through real-world deployments, research, and MVPs.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-14">
+                <div class="bg-white border border-slate-200 rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-md transition relative overflow-hidden">
+                    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-blue-600 to-cyan-500"></div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider">Phase 1 • Months 1–6</span>
+                        <span class="text-2xl font-black text-slate-200">01</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900">Intensive Learning & Engineering</h3>
+                    <p class="text-sm text-slate-600 mt-2">Common Python Full Stack foundation followed by 5 parallel specialization tracks.</p>
+                    <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Common Foundation:</strong> Python, HTML/CSS/JS, SQL, FastAPI/Flask/Django, REST APIs, Git & React.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>8 Skill Pillars & 12 Advanced Domains:</strong> From Data Science & ML to GenAI & Multi-Agentic AI.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Core Enablers:</strong> Math for AI, 200+ DSA problems, Database Engineering, Cloud & Software QA.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Continuous Practice:</strong> Guided coding labs, hackathon problem analysis, and monthly demos.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-3xl p-7 sm:p-8 shadow-sm hover:shadow-md transition relative overflow-hidden">
+                    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-orange-500 to-amber-500"></div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-lg bg-orange-50 text-orange-700 text-xs font-bold uppercase tracking-wider">Phase 2 • Months 7–12</span>
+                        <span class="text-2xl font-black text-slate-200">02</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900">Applied Projects, MVPs & Career Acceleration</h3>
+                    <p class="text-sm text-slate-600 mt-2">Apply multi-skill stacks to 10+ industries, publish research, launch MVPs, and prepare for top roles.</p>
+                    <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Domain-Focused Capstone Projects:</strong> Production apps across Healthcare, FinTech, EV, Semiconductors & more.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Startup MVP Development:</strong> Customer discovery, UI/UX, cloud deployment (AWS/GCP/Render) & validation.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Research & Publications:</strong> Baseline reproduction, experimentation, and IEEE/Conference paper drafting.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                            <span><strong>Industry Immersion & Placement Readiness:</strong> Live company projects, system design, mock interviews & portfolio.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6 Levels of Project-Based Learning -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-orange-600">Progressive Engineering Rigor</span>
+                        <h3 class="text-2xl font-black text-slate-900 mt-1">Six Levels of Project-Based Learning</h3>
+                    </div>
+                    <p class="text-sm text-slate-500 max-w-md">Complexity increases systematically from single-concept notebooks to full production startup MVPs.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-6 gap-4">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-100 text-blue-700 text-xs font-bold">Level 1</span>
+                            <h4 class="font-bold text-slate-900 mt-2 text-sm">Basic Concept Projects</h4>
+                            <p class="text-xs text-slate-600 mt-1.5">Single-concept experiments in Colab/Kaggle, Gradio & Streamlit.</p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] font-bold text-blue-600">Learn & Understand</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-md bg-cyan-100 text-cyan-700 text-xs font-bold">Level 2</span>
+                            <h4 class="font-bold text-slate-900 mt-2 text-sm">Advanced Concept Apps</h4>
+                            <p class="text-xs text-slate-600 mt-1.5">Combine FastAPI, React, PostgreSQL/MongoDB, Auth & ML APIs.</p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] font-bold text-cyan-700">Integrate & Implement</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-700 text-xs font-bold">Level 3</span>
+                            <h4 class="font-bold text-slate-900 mt-2 text-sm">Main Industry Projects</h4>
+                            <p class="text-xs text-slate-600 mt-1.5">End-to-end multi-skill solutions with Vector DBs & cloud deployment.</p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] font-bold text-emerald-700">Build & Deploy</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-md bg-purple-100 text-purple-700 text-xs font-bold">Level 4</span>
+                            <h4 class="font-bold text-slate-900 mt-2 text-sm">Extended Hackathons</h4>
+                            <p class="text-xs text-slate-600 mt-1.5">Solve unfamiliar challenges in teams and pitch POCs to technical juries.</p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] font-bold text-purple-700">Innovate & Experiment</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-800 text-xs font-bold">Level 5</span>
+                            <h4 class="font-bold text-slate-900 mt-2 text-sm">Research-Based Projects</h4>
+                            <p class="text-xs text-slate-600 mt-1.5">Literature review, gap discovery, baseline reproduction & IEEE papers.</p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-slate-200 text-[11px] font-bold text-amber-700">Research & Validate</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-md bg-orange-500 text-white text-xs font-bold">Level 6</span>
+                            <h4 class="font-bold text-slate-900 mt-2 text-sm">Startup MVP Development</h4>
+                            <p class="text-xs text-slate-700 mt-1.5">Real-user products with Agentic AI layers, pitch decks & business models.</p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-orange-200 text-[11px] font-bold text-orange-600">Innovate & Commercialize</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE 6 x 100+ LEARNING FRAMEWORK + 6 MANDATORY DELIVERABLES    -->
+    <!-- ===================================================================== -->
+    <section id="framework" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-orange-600 bg-orange-50 px-3 py-1.5 rounded-full">600+ Learning & Innovation Activities</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">The 6 × 100+ Learning Framework</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">Explore each of the six 100+ series that create unmatched breadth, depth, and adaptability.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8" id="series-tabs" role="tablist"></div>
+            <div id="series-panel" class="bg-brand-navy text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-white/10 mb-16"></div>
+
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h3 class="text-2xl sm:text-3xl font-black text-slate-900">6 Mandatory Experiential Deliverables</h3>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Every learner builds a concrete, verifiable record across six core outcomes during the program.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-blue-400 transition">
+                    <div class="w-12 h-12 rounded-xl bg-blue-600 text-white font-black text-xl flex items-center justify-center mb-4">6</div>
+                    <h4 class="text-lg font-bold text-slate-900">Hackathons</h4>
+                    <p class="text-sm text-slate-600 mt-2">High-intensity problem solving, team collaboration, rapid architecture design, and jury-evaluated prototypes.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-purple-400 transition">
+                    <div class="w-12 h-12 rounded-xl bg-purple-600 text-white font-black text-xl flex items-center justify-center mb-4">6</div>
+                    <h4 class="text-lg font-bold text-slate-900">Technical Seminars</h4>
+                    <p class="text-sm text-slate-600 mt-2">Deep industry exposure, emerging technology presentations, and defending technical design decisions.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-orange-400 transition">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500 text-white font-black text-xl flex items-center justify-center mb-4">6</div>
+                    <h4 class="text-lg font-bold text-slate-900">Research Papers</h4>
+                    <p class="text-sm text-slate-600 mt-2">Literature matrices, research gap discovery, baseline experimentation, and publication-grade paper drafting.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-emerald-400 transition">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white font-black text-xl flex items-center justify-center mb-4">6</div>
+                    <h4 class="text-lg font-bold text-slate-900">MVPs / Real Projects</h4>
+                    <p class="text-sm text-slate-600 mt-2">Working, tested, cloud-deployed AI products showcased on GitHub and LinkedIn with full documentation.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-pink-400 transition">
+                    <div class="w-12 h-12 rounded-xl bg-pink-600 text-white font-black text-xl flex items-center justify-center mb-4">6</div>
+                    <h4 class="text-lg font-bold text-slate-900">Startup Pitches</h4>
+                    <p class="text-sm text-slate-600 mt-2">Problem-solution validation, novelty, customer personas, and business models pitched across 10 domains.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-cyan-400 transition">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-600 text-white font-black text-xl flex items-center justify-center mb-4">6</div>
+                    <h4 class="text-lg font-bold text-slate-900">Industry References</h4>
+                    <p class="text-sm text-slate-600 mt-2">Real-world business development & networking practice with goodies/cash rewards per verified reference.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8 SKILL PILLARS, 12 ADVANCED DOMAINS & 10 INDUSTRY DOMAINS            -->
+    <!-- ===================================================================== -->
+    <section id="curriculum" class="py-20 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1.5 rounded-full">Complete Technical Stack</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">8 Core AI Skill Pillars & 12 Advanced Domains</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">A unified engineering pathway from Python Full Stack foundations to autonomous multi-agent systems.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-blue-600 uppercase">Pillar 01</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">Python Full Stack</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">Python, JavaScript, REST APIs, SQL, React, FastAPI/Flask/Django, Git & automated testing.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-cyan-600 uppercase">Pillar 02</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">Data Science</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">Statistics, Exploratory Data Analysis (EDA), SQL, Pandas, NumPy & data storytelling.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-indigo-600 uppercase">Pillar 03</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">BI, Cloud & MLOps</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">Business Intelligence dashboards, data pipelines, Spark, Docker, Kubernetes, CI/CD & monitoring.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-emerald-600 uppercase">Pillar 04</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">Machine Learning & Adv ML</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">Regression, classification, ensembles, Time Series, Anomaly Detection, Recommenders, AutoML & XAI.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-purple-600 uppercase">Pillar 05</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">Deep Learning & Vision</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">CNNs, Transformers, YOLO object detection, segmentation & multimodal computer vision.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-pink-600 uppercase">Pillar 06</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">NLP & Conversational AI</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">Text analytics, vector embeddings, speech processing, language models & intelligent chatbots.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+                    <span class="text-xs font-extrabold text-orange-600 uppercase">Pillar 07</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1">Generative AI & LLMs</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-2">LLMs, Prompt Engineering, Fine-Tuning, RAG architectures, LLM evaluation & multimodal GenAI.</p>
+                </div>
+                <div class="bg-gradient-to-br from-orange-500 to-amber-600 text-white rounded-2xl p-6 shadow-md">
+                    <span class="text-xs font-extrabold text-orange-100 uppercase">Pillar 08 • Frontier</span>
+                    <h3 class="text-lg font-bold mt-1">Agentic AI Systems</h3>
+                    <p class="text-xs sm:text-sm text-orange-50 mt-2">Autonomous agents, tool-calling, persistent memory, Model Context Protocol (MCP) & multi-agent workflows.</p>
+                </div>
+            </div>
+
+            <!-- 12 Advanced Domains -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm mb-14">
+                <h3 class="text-xl sm:text-2xl font-black text-slate-900 mb-6">12 Advanced & Emerging Domains</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">01</strong> Big Data (Spark, Kafka, Lakehouse)</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">02</strong> Edge AI, IoT, Drones & Robotics</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">03</strong> AI for Cybersecurity & SOC Agents</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">04</strong> AI for Quantum Computing (Qiskit)</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">05</strong> Product Mgmt, Agile, SDLC & DevOps</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">06</strong> Design Thinking & Solution Architecture</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">07</strong> Rapid Prototyping & Vibe Coding</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">08</strong> UI/UX & Human-Centred Design</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">09</strong> MLOps, LLMOps & Cloud Engineering</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">10</strong> AI Security, Governance & Safety</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">11</strong> AI Research & Distributed Training</div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 font-medium text-slate-800"><strong class="text-orange-600 mr-1.5">12</strong> System Design (HLD/LLD) & FinOps</div>
+                </div>
+            </div>
+
+            <!-- 10 Industry Domains Applied AI -->
+            <div>
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-orange-600">Cross-Industry Application</span>
+                        <h3 class="text-2xl font-black text-slate-900 mt-1">10 Industry Domains for Project Development</h3>
+                    </div>
+                    <p class="text-sm text-slate-500">Apply AI to real domain challenges before specializing.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 text-sm">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Healthcare & Life Sciences</div>
+                        <p class="text-xs text-slate-500 mt-1">Medical imaging triage, diagnostics & patient analytics.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">FinTech & Banking</div>
+                        <p class="text-xs text-slate-500 mt-1">Fraud anomaly detection, credit risk & financial agents.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Semiconductor & Electronics</div>
+                        <p class="text-xs text-slate-500 mt-1">Visual chip defect detection & yield optimization.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">EV & Renewable Energy</div>
+                        <p class="text-xs text-slate-500 mt-1">Battery health analytics & charging demand forecasts.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Agriculture</div>
+                        <p class="text-xs text-slate-500 mt-1">Crop disease CV recognition & precision farming.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Cybersecurity</div>
+                        <p class="text-xs text-slate-500 mt-1">Network threat detection & automated SOC assistants.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Manufacturing 4.0</div>
+                        <p class="text-xs text-slate-500 mt-1">Predictive maintenance, machine vision & robotics.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Retail & E-Commerce</div>
+                        <p class="text-xs text-slate-500 mt-1">Recommendation engines & customer AI agents.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Education & EdTech</div>
+                        <p class="text-xs text-slate-500 mt-1">Agentic AI tutors & personalized learning paths.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                        <div class="font-bold text-slate-900">Smart Cities & Real Estate</div>
+                        <p class="text-xs text-slate-500 mt-1">Intelligent traffic analytics & urban automation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE CAREER ECOSYSTEM DIAGNOSTIC & 8 JOB ROLES                 -->
+    <!-- ===================================================================== -->
+    <section id="careers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full">Career Ecosystem Diagnostic</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">8 High-Impact AI Career Pathways</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">Select your area of interest below to inspect the exact skill stack, target job role, and deliverables.</p>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl mb-12">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 space-y-2.5" id="career-buttons"></div>
+                    <div class="lg:col-span-7 bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8" id="career-detail"></div>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8">
+                <div class="grid lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">Portfolio of Proof</span>
+                        <h3 class="text-2xl font-black text-slate-900 mt-1">Evidence-Based Evaluation</h3>
+                        <p class="text-sm text-slate-600 mt-2">Students graduate with a measurable achievement profile backed by GitHub commits, live demos, research reports, jury scores, and recorded technical defenses.</p>
+                    </div>
+                    <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4 text-xs">
+                        <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                            <div class="font-bold text-blue-700 uppercase mb-2">Technical Proof</div>
+                            <ul class="space-y-1.5 text-slate-600">
+                                <li>• Assessed Coding & DSA</li>
+                                <li>• Concept Presentations</li>
+                                <li>• Tool Benchmarks</li>
+                                <li>• Architecture Defenses</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                            <div class="font-bold text-emerald-700 uppercase mb-2">Build Proof</div>
+                            <ul class="space-y-1.5 text-slate-600">
+                                <li>• Production GitHub Repos</li>
+                                <li>• Live Cloud Deployments</li>
+                                <li>• 6 Working MVPs</li>
+                                <li>• API & QA Testing</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white border border-slate-200 rounded-2xl p-4">
+                            <div class="font-bold text-orange-600 uppercase mb-2">Innovation Proof</div>
+                            <ul class="space-y-1.5 text-slate-600">
+                                <li>• 6 Research Papers</li>
+                                <li>• 6 Hackathon Prototypes</li>
+                                <li>• 6 Startup Pitch Decks</li>
+                                <li>• 6 Industry References</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FOUNDER & MENTORSHIP CREDENTIALS                                      -->
+    <!-- ===================================================================== -->
+    <section id="founder" class="py-20 bg-brand-navy text-white relative overflow-hidden">
+        <div class="pointer-events-none absolute -bottom-24 -right-24 w-96 h-96 bg-orange-500/15 rounded-full blur-3xl"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5">
+                    <div class="bg-white/5 border border-white/15 rounded-3xl p-7 sm:p-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center text-2xl font-black text-white shadow-glow">
+                                SA
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-orange-400">Founder & CEO — PragyanAI</span>
+                                <h3 class="text-2xl font-black text-white">Sateesh Ambesange</h3>
+                                <p class="text-xs text-slate-300">NITK Alumni • 25+ Years Product IT Experience</p>
+                            </div>
+                        </div>
+
+                        <blockquote class="text-sm sm:text-base italic text-slate-200 border-l-4 border-orange-500 pl-4 py-1 mb-6">
+                            "I am not building for education from the outside. I understand the engineering, product, and hiring ecosystem I am trying to transform."
+                        </blockquote>
+
+                        <div class="space-y-3 text-xs sm:text-sm text-slate-300">
+                            <div class="flex items-center gap-3">
+                                <span class="w-2 h-2 rounded-full bg-orange-400"></span>
+                                <span>Global Tech Leadership: <strong>Intel, Samsung, Philips, SanDisk</strong> (India, USA, Japan)</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+                                <span>Fellowships: <strong>Stanford Ignite, Stanford Seed Spark, IIMA Business Strategy, SLP Fellow</strong></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                <span>Entity: <strong>Pragyan SmartAI Technology LLP</strong> (Bengaluru)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Trainer Profile Matters</span>
+                        <h2 class="text-3xl sm:text-4xl font-black mt-2">Learn How Industry Thinks, Builds & Evaluates Engineers</h2>
+                        <p class="text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                            Backed by 25+ years of real product engineering and invited resource-person engagements at India's leading technological universities and MeitY-supported academies.
+                        </p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                            <div class="text-xs font-bold text-orange-400 uppercase">IIT Guwahati (MeitY, Govt. of India)</div>
+                            <div class="font-bold text-white mt-1">E&ICT Academy Resource Person</div>
+                            <p class="text-xs text-slate-300 mt-1.5">Delivered FDPs on Deep Learning, Agentic AI Applications & Generative AI in Cybersecurity (2026).</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                            <div class="text-xs font-bold text-cyan-400 uppercase">JNTU Hyderabad (DILT)</div>
+                            <div class="font-bold text-white mt-1">GenAI & LLMs Program Resource Person</div>
+                            <p class="text-xs text-slate-300 mt-1.5">Led the 6-Month Online Certificate Course in Data Science & Generative AI LLMs.</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                            <div class="text-xs font-bold text-emerald-400 uppercase">IMS Ghaziabad & Universities</div>
+                            <div class="font-bold text-white mt-1">International FDP Speaker</div>
+                            <p class="text-xs text-slate-300 mt-1.5">Recognized for Global Pedagogical Excellence, AI Innovation & Research Leadership.</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+                            <div class="text-xs font-bold text-purple-400 uppercase">Govt. & Startup Recognition</div>
+                            <div class="font-bold text-white mt-1">DPIIT & Startup Karnataka Certified</div>
+                            <p class="text-xs text-slate-300 mt-1.5">DIPP86007 • Elevate Winner • Associated with VTU, IIIT-B Innovation Centre & NSDC ecosystems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE NOTEBOOKLM PROGRAM GUIDES                                 -->
+    <!-- ===================================================================== -->
+    <section id="resources" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-full">Interactive AI Deep-Dive</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">Explore Program Knowledge Bases on NotebookLM</h2>
+                <p class="text-slate-600 mt-3 text-base">Ask questions, listen to audio overviews, and explore every detail of the PragyanAI 6+6 Month Program through our curated Google NotebookLM workspaces.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="https://notebooklm.link.google/hlhFJHcr65ik" target="_blank" rel="noopener noreferrer" class="group bg-white border border-slate-200 hover:border-orange-400 rounded-3xl p-6 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center mb-4 group-hover:bg-orange-500 group-hover:text-white transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-orange-600">NotebookLM Guide 01</span>
+                        <h3 class="text-lg font-bold text-slate-900 mt-1">Program Vision & 6×100+ Ecosystem</h3>
+                        <p class="text-sm text-slate-600 mt-2">Interactive Q&A on PragyanAI's 6-way learning methodology, deliverables, and differentiation.</p>
+                    </div>
+                    <div class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-orange-600 group-hover:gap-3 transition-all">
+                        Open NotebookLM
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </div>
+                </a>
+
+                <a href="https://notebooklm.link.google/uOVDgT4DMVra" target="_blank" rel="noopener noreferrer" class="group bg-white border border-slate-200 hover:border-blue-400 rounded-3xl p-6 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4 group-hover:bg-blue-600 group-hover:text-white transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">NotebookLM Guide 02</span>
+                        <h3 class="text-lg font-bold text-slate-900 mt-1">Curriculum, Tracks & Project Levels</h3>
+                        <p class="text-sm text-slate-600 mt-2">Explore the 8 skill pillars, 5 parallel specialization tracks, and the 6-level project ladder.</p>
+                    </div>
+                    <div class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-blue-600 group-hover:gap-3 transition-all">
+                        Open NotebookLM
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </div>
+                </a>
+
+                <a href="https://notebooklm.link.google/kti5k3xR6CvR" target="_blank" rel="noopener noreferrer" class="group bg-white border border-slate-200 hover:border-emerald-400 rounded-3xl p-6 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4 group-hover:bg-emerald-600 group-hover:text-white transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">NotebookLM Guide 03</span>
+                        <h3 class="text-lg font-bold text-slate-900 mt-1">Career Outcomes, ROI & Pitch Deck</h3>
+                        <p class="text-sm text-slate-600 mt-2">Dive into the 8 high-impact AI job roles, industry domains, and founding batch ROI.</p>
+                    </div>
+                    <div class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-emerald-600 group-hover:gap-3 transition-all">
+                        Open NotebookLM
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </div>
+                </a>
+
+                <a href="https://notebooklm.link.google/1jIxfDmwLrT8" target="_blank" rel="noopener noreferrer" class="group bg-white border border-slate-200 hover:border-purple-400 rounded-3xl p-6 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center mb-4 group-hover:bg-purple-600 group-hover:text-white transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-purple-600">NotebookLM Guide 04</span>
+                        <h3 class="text-lg font-bold text-slate-900 mt-1">Interactive Deep-Dive & FAQ Studio</h3>
+                        <p class="text-sm text-slate-600 mt-2">Explore study guides, audio briefings, and direct Q&A across all PragyanAI program documents.</p>
+                    </div>
+                    <div class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-purple-600 group-hover:gap-3 transition-all">
+                        Open NotebookLM
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE DOCUMENT RAG AI ASSISTANT (BACKEND + OFFLINE FALLBACK)    -->
+    <!-- ===================================================================== -->
+    <section id="rag-assistant" class="py-20 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-orange-600 bg-orange-50 border border-orange-200 px-3 py-1.5 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-orange-500 animate-pulse"></span>
+                    Live Document RAG Engine
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">Ask PragyanAI Document Assistant</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">Powered by Groq + LangChain Retrieval-Augmented Generation (RAG) indexed across both official PDFs, with instant local citations & direct contact fallback when offline.</p>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-3xl shadow-2xl border border-slate-800 overflow-hidden">
+                <div class="px-5 py-4 bg-white/5 border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center font-black text-sm shadow-glow">AI</div>
+                        <div>
+                            <div class="text-sm font-bold text-white">PragyanAI Knowledge RAG</div>
+                            <div class="text-[11px] text-emerald-400 flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                                Indexed: 2 Official PDFs (85 Pages • 18 Semantic Chunks)
+                            </div>
+                        </div>
+                    </div>
+                    <button id="rag-clear-btn" type="button" class="text-xs font-semibold text-slate-400 hover:text-white bg-white/5 hover:bg-white/10 px-3 py-1.5 rounded-lg transition">
+                        Reset Chat
+                    </button>
+                </div>
+
+                <div class="px-5 py-3 bg-white/[0.02] border-b border-white/10 flex flex-wrap gap-2">
+                    <button type="button" class="rag-prompt-chip text-xs bg-white/10 hover:bg-orange-500/20 hover:border-orange-400/50 border border-white/10 text-slate-200 px-3 py-1.5 rounded-full transition">How is PragyanAI different from traditional courses?</button>
+                    <button type="button" class="rag-prompt-chip text-xs bg-white/10 hover:bg-orange-500/20 hover:border-orange-400/50 border border-white/10 text-slate-200 px-3 py-1.5 rounded-full transition">What is the Founding Batch fee & salary ROI?</button>
+                    <button type="button" class="rag-prompt-chip text-xs bg-white/10 hover:bg-orange-500/20 hover:border-orange-400/50 border border-white/10 text-slate-200 px-3 py-1.5 rounded-full transition">Explain the 6x100+ framework & 6 mandatory deliverables</button>
+                    <button type="button" class="rag-prompt-chip text-xs bg-white/10 hover:bg-orange-500/20 hover:border-orange-400/50 border border-white/10 text-slate-200 px-3 py-1.5 rounded-full transition">Who is Sateesh Ambesange & what are his credentials?</button>
+                    <button type="button" class="rag-prompt-chip text-xs bg-white/10 hover:bg-orange-500/20 hover:border-orange-400/50 border border-white/10 text-slate-200 px-3 py-1.5 rounded-full transition">What are the 6 levels of project-based learning?</button>
+                </div>
+
+                <div id="rag-messages" class="p-5 sm:p-6 space-y-5 h-[420px] overflow-y-auto scroll-smooth">
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-orange-500/20 border border-orange-400/30 text-orange-400 flex items-center justify-center shrink-0 text-xs font-black">AI</div>
+                        <div class="bg-white/10 border border-white/10 rounded-2xl rounded-tl-none p-4 text-sm text-slate-200 max-w-2xl leading-relaxed">
+                            <p>Hello! I am the <strong>PragyanAI Document RAG Assistant</strong>. I retrieve exact passages from both official program documents (<em>Passed Out Student Program - Pitch</em> & <em>How Our Program Is Different</em>) to answer your questions with citations.</p>
+                            <p class="mt-2 text-xs text-slate-400">Click any starter question above or type your own question below.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="rag-form" class="p-4 bg-white/5 border-t border-white/10 flex gap-3 items-center">
+                    <input
+                        id="rag-input"
+                        type="text"
+                        autocomplete="off"
+                        placeholder="Ask about 8 skills, 30:70 model, fees, Agentic AI, research papers, or contact..."
+                        class="flex-1 bg-slate-950/80 border border-white/15 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-400 outline-none"
+                    >
+                    <button id="rag-submit-btn" type="submit" class="inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold px-5 py-3 rounded-xl shadow-glow transition text-sm shrink-0">
+                        <span>Ask</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FOUNDING BATCH INVESTMENT & SALARY ROI                                -->
+    <!-- ===================================================================== -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-orange-600 bg-orange-50 px-3 py-1.5 rounded-full">Founding Batch Offer • First 100 Learners</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-4">The Investment & The Career Return</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">Aligned incentives designed to make high-impact AI engineering accessible to committed learners.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-brand-navy text-white rounded-3xl p-8 shadow-2xl border border-orange-500/40 relative overflow-hidden">
+                    <div class="inline-block bg-orange-500 text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider mb-4">Save ₹50,000 • Founding Batch</div>
+                    <h3 class="text-2xl font-black">Program Fee Structure</h3>
+                    <p class="text-sm text-slate-300 mt-1">Discounted from standard program value of <span class="line-through text-slate-400">₹1,50,000</span></p>
+
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-center justify-between bg-white/10 rounded-2xl p-4 border border-white/10">
+                            <div>
+                                <div class="text-sm font-bold text-white">Initial Training Fee</div>
+                                <div class="text-xs text-slate-300">Covers 6+6 month ecosystem & mentorship</div>
+                            </div>
+                            <div class="text-2xl font-black text-orange-400">₹50,000</div>
+                        </div>
+
+                        <div class="flex justify-center text-orange-400 font-black text-xl">+</div>
+
+                        <div class="flex items-center justify-between bg-white/10 rounded-2xl p-4 border border-white/10">
+                            <div>
+                                <div class="text-sm font-bold text-white">Success Fee</div>
+                                <div class="text-xs text-slate-300">Payable only after successful placement</div>
+                            </div>
+                            <div class="text-2xl font-black text-cyan-400">₹50,000</div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-white/15 flex items-baseline justify-between">
+                        <span class="text-sm font-semibold text-slate-300">Total Founding Batch Value</span>
+                        <span class="text-3xl font-black text-white">₹1,00,000</span>
+                    </div>
+
+                    <a href="#apply" class="mt-6 block w-full text-center bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold py-4 rounded-2xl shadow-glow transition">
+                        Apply for Founding Batch
+                    </a>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-100 px-3 py-1.5 rounded-full">Industry Benchmarks</span>
+                        <h3 class="text-2xl font-black text-slate-900 mt-4">Industry Salary Potential</h3>
+                        <p class="text-sm text-slate-600 mt-2">High-demand AI engineering roles where demonstrable portfolio capability commands premium compensation.</p>
+
+                        <div class="mt-7 space-y-5">
+                            <div>
+                                <div class="flex justify-between text-sm font-bold mb-1.5">
+                                    <span class="text-slate-900">Agentic AI Engineer</span>
+                                    <span class="text-orange-600">₹10 – ₹25 LPA</span>
+                                </div>
+                                <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+                                    <div class="h-full w-[95%] bg-gradient-to-r from-orange-500 to-amber-500 rounded-full"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-bold mb-1.5">
+                                    <span class="text-slate-900">Generative AI Engineer</span>
+                                    <span class="text-blue-600">₹8 – ₹18 LPA</span>
+                                </div>
+                                <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+                                    <div class="h-full w-[75%] bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-bold mb-1.5">
+                                    <span class="text-slate-900">AI / ML / Full Stack AI Engineer</span>
+                                    <span class="text-emerald-600">₹6 – ₹15 LPA</span>
+                                </div>
+                                <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+                                    <div class="h-full w-[60%] bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 bg-white border border-slate-200 rounded-2xl p-4 text-xs text-slate-500 leading-relaxed">
+                        <strong class="text-slate-700">Transparent Note:</strong> Career outcomes and compensation depend on individual learner performance, portfolio quality, eligibility, market conditions, and employer selection. PragyanAI provides structured skill mastery, portfolio proof, and career acceleration support.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SUBMIT INTEREST FORM (BACKEND + OFFLINE DIRECT CONTACT) & CONTACT     -->
+    <!-- ===================================================================== -->
+    <section id="apply" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Contact Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-orange-400">Start Your Transformation</span>
+                    <h2 class="text-3xl sm:text-4xl font-black leading-tight">Ready to Build the Future With AI?</h2>
+                    <p class="text-slate-300 text-sm sm:text-base">
+                        Apply for the Founding Batch of the 6+6 Month AI Engineering & Innovation Program, or reach out for college/institutional partnerships and corporate upskilling.
+                    </p>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+                        <div class="font-bold text-white text-base">Contact & Action Panel</div>
+                        <div class="text-sm text-slate-300">
+                            <p class="font-semibold text-orange-400">Sateesh Ambesange</p>
+                            <p class="text-xs text-slate-400">Founder & CEO, PragyanAI (NITK, 25+ Yrs Product IT Exp)</p>
+                        </div>
+                        <div class="space-y-2.5 text-sm">
+                            <a href="tel:+919741007422" class="flex items-center gap-3 text-slate-200 hover:text-orange-400 transition">
+                                <svg class="w-5 h-5 text-orange-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                +91-9741007422
+                            </a>
+                            <a href="mailto:sateesh.ambesange@pragyanai.com" class="flex items-center gap-3 text-slate-200 hover:text-orange-400 transition break-all">
+                                <svg class="w-5 h-5 text-cyan-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                sateesh.ambesange@pragyanai.com
+                            </a>
+                            <a href="mailto:pragyan.ai.school@gmail.com" class="flex items-center gap-3 text-slate-200 hover:text-orange-400 transition break-all">
+                                <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                pragyan.ai.school@gmail.com
+                            </a>
+                            <div class="flex items-start gap-3 text-slate-400 text-xs pt-2 border-t border-white/10">
+                                <svg class="w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                Pragyan SmartAI Technology LLP, Akshayanagar, Bengaluru, Karnataka, India
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Submit Interest Form -->
+                <div class="lg:col-span-7 bg-white text-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                    <h3 class="text-2xl font-black text-slate-900">Submit Interest & Counseling Request</h3>
+                    <p class="text-sm text-slate-500 mt-1">Fill out the form below to schedule your counseling call and receive the detailed syllabus.</p>
+
+                    <form id="application-form" name="pragyanai-application" method="POST" class="mt-6 space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+                                <input id="fullName" name="fullName" type="text" required placeholder="e.g., Aarav Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Phone / WhatsApp *</label>
+                                <input id="phone" name="phone" type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email Address *</label>
+                                <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label for="profile" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Current Profile *</label>
+                                <select id="profile" name="profile" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none text-sm bg-white">
+                                    <option value="">Select your background</option>
+                                    <option value="Passed Out Graduate">Passed Out Graduate (Job Seeker)</option>
+                                    <option value="Final Year Student">Final / Pre-Final Year Student</option>
+                                    <option value="Working Professional">Working Professional (Upskilling)</option>
+                                    <option value="College / Institution">College / Institutional Partner</option>
+                                    <option value="Industry / Hiring Partner">Industry / Hiring Partner</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="track" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Primary Target Career Track</label>
+                            <select id="track" name="track" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none text-sm bg-white">
+                                <option value="Agentic AI & Generative AI Engineer">Agentic AI & Generative AI Engineer</option>
+                                <option value="Full Stack AI Developer">Full Stack AI Developer</option>
+                                <option value="Machine Learning & Data Scientist">Machine Learning & Data Scientist</option>
+                                <option value="Computer Vision & Deep Learning Engineer">Computer Vision & Deep Learning Engineer</option>
+                                <option value="NLP & Conversational AI Engineer">NLP & Conversational AI Engineer</option>
+                                <option value="AI Solutions & MLOps Engineer">AI Solutions & MLOps Engineer</option>
+                                <option value="Not Sure — Need Counseling">Not Sure — Guide Me During Counseling</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Questions or Goals (Optional)</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Tell us about your graduation year, goals, or any questions..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold py-4 rounded-2xl shadow-glow transition transform hover:-translate-y-0.5 text-sm sm:text-base">
+                            Submit Interest
+                        </button>
+                    </form>
+
+                    <!-- Inline Confirmation Message (Backend Online) -->
+                    <div id="form-success" class="hidden mt-6 bg-emerald-50 border border-emerald-200 rounded-2xl p-5 text-emerald-900">
+                        <div class="flex items-start gap-3">
+                            <span class="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 font-bold">✓</span>
+                            <div>
+                                <h4 class="font-bold text-base">Interest Submitted Successfully!</h4>
+                                <p id="form-success-detail" class="text-sm text-emerald-800 mt-1">Thank you for your interest in PragyanAI. Our team will reach out shortly, or you can connect directly with Sateesh Ambesange at <strong>+91-9741007422</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Contact Fallback Box (Shown when Backend is Offline / Unreachable) -->
+                    <div id="form-offline-contact" class="hidden mt-6 bg-amber-50 border border-amber-300 rounded-2xl p-5 text-slate-900">
+                        <div class="flex items-start gap-3">
+                            <span class="w-7 h-7 rounded-full bg-orange-500 text-white flex items-center justify-center shrink-0 font-bold text-sm">!</span>
+                            <div class="space-y-2.5 w-full">
+                                <h4 class="font-bold text-base text-slate-900">Live Server Currently Offline — Contact Us Directly</h4>
+                                <p class="text-sm text-slate-700">Our live submission server is currently offline. Please reach out directly to reserve your Founding Batch seat or request counseling:</p>
+                                <div class="flex flex-wrap gap-2 pt-1">
+                                    <a href="tel:+919741007422" class="inline-flex items-center gap-1.5 bg-brand-navy hover:bg-slate-800 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                                        Call: +91-9741007422
+                                    </a>
+                                    <a href="https://wa.me/919741007422?text=Hi%20Sateesh%2C%20I%20am%20interested%20in%20the%20PragyanAI%206%2B6%20Month%20AI%20Engineering%20Program." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                                        WhatsApp: +91-9741007422
+                                    </a>
+                                    <a href="mailto:sateesh.ambesange@pragyanai.com,pragyan.ai.school@gmail.com?subject=PragyanAI%206%2B6%20Month%20Program%20Interest" class="inline-flex items-center gap-1.5 bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                                        Email: sateesh.ambesange@pragyanai.com
+                                    </a>
+                                </div>
+                                <p class="text-xs text-slate-500">Alternate Email: <strong>pragyan.ai.school@gmail.com</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER                                                                -->
+    <!-- ===================================================================== -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
+                <div class="bg-white rounded-lg px-2 py-1 flex items-center">
+                    <img
+                        src="./PragyanAI_Transperent.png"
+                        data-github-src="https://raw.githubusercontent.com/pragyanaischool/PragyanAI_Super_ELITE_PROGRAM_6Month_6Month/main/PragyanAI_Transperent.png"
+                        alt="PragyanAI Logo"
+                        class="h-6 w-auto object-contain"
+                        onerror="if(!this.dataset.triedGh){this.dataset.triedGh='1';this.src=this.dataset.githubSrc;}else{this.style.display='none';this.nextElementSibling.style.display='inline';}"
+                    >
+                    <span class="hidden font-black text-slate-900 tracking-wider text-xs">PRAGYAN <span class="text-orange-500">AI</span></span>
+                </div>
+                <span class="text-slate-600">|</span>
+                <span>Grow with Gyan — Beyond AI Training. Building AI Capability.</span>
+            </div>
+            <div class="text-slate-500">
+                © <span id="year"></span> Pragyan SmartAI Technology LLP. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick-Access RAG Assistant Button -->
+    <a href="#rag-assistant" id="floating-rag-btn" aria-label="Ask PragyanAI RAG Assistant" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-full shadow-2xl border border-white/20 transition transform hover:scale-105">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+        <span>Ask Document AI</span>
+    </a>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT LOGIC                                          -->
+    <!-- ===================================================================== -->
+    <script>
+        (function () {
+            // Set current year in footer
+            const yearEl = document.getElementById('year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // -----------------------------------------------------------------
+            // 1. Mobile Navigation Drawer Toggle
+            // -----------------------------------------------------------------
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('menu-icon-open');
+            const iconClose = document.getElementById('menu-icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                iconOpen.classList.toggle('hidden', isHidden);
+                iconClose.classList.toggle('hidden', !isHidden);
+            }
+
+            if (mobileBtn) {
+                mobileBtn.addEventListener('click', toggleMobileMenu);
+            }
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+                });
+            });
+
+            // -----------------------------------------------------------------
+            // 2. Interactive 6 x 100+ Learning Framework Tabs
+            // -----------------------------------------------------------------
+            const seriesData = [
+                {
+                    id: 'concepts',
+                    badge: 'Series 01',
+                    title: '100+ Key Concepts',
+                    outcome: 'Technical Mastery',
+                    summary: 'Deep-dive into core CSE and AI concepts combining mathematical intuition, architecture, Python implementation, MCQs, and peer-to-peer teaching.',
+                    highlights: [
+                        'Mathematics for AI: Linear algebra, calculus, probability & optimization',
+                        'DSA & Problem Solving: 200+ coding problems & interview rounds',
+                        'Database Engineering: SQL, PostgreSQL, MongoDB, Redis & Vector DBs',
+                        'Cloud & QA: AWS/Azure/GCP, Docker, Kubernetes, CI/CD & API testing'
+                    ],
+                    deliverable: 'Concept maps, Python implementations, oral technical defenses & peer teaching sessions.'
+                },
+                {
+                    id: 'hackathons',
+                    badge: 'Series 02',
+                    title: '100+ Hackathon Problems',
+                    outcome: 'Real-World Problem Solving',
+                    summary: 'Master a repeatable 6-step engineering methodology to dissect unfamiliar hackathon challenges, datasets, constraints, and solution architectures.',
+                    highlights: [
+                        'Step 1–2: Stakeholder discovery, dataset inspection & feasibility analysis',
+                        'Step 3–4: Success criteria, system architecture & technology trade-offs',
+                        'Step 5–6: Rapid MVP build plan, proof-of-concept & technical jury pitch',
+                        'Evaluated using structured rubrics for innovation, feasibility & impact'
+                    ],
+                    deliverable: 'Working POC prototypes, architecture diagrams, latency/accuracy benchmarks & pitch decks.'
+                },
+                {
+                    id: 'startups',
+                    badge: 'Series 03',
+                    title: '100+ Startup Ideas',
+                    outcome: 'Entrepreneurial Thinking',
+                    summary: 'Develop product-builder intuition by analyzing real-world pain points, AI differentiation, customer personas, pricing, and monetization models.',
+                    highlights: [
+                        'Identify real customer pain points & map AI opportunity zones',
+                        'Competitive landscape analysis, differentiation & clear USP',
+                        'Unit economics, business model design & go-to-market planning',
+                        'Convert top validated concepts into full Level-6 Startup MVPs'
+                    ],
+                    deliverable: 'Problem briefs, customer personas, AI opportunity maps & investor-style pitch decks.'
+                },
+                {
+                    id: 'research',
+                    badge: 'Series 04',
+                    title: '100+ Research Concepts',
+                    outcome: 'Scientific Research Capability',
+                    summary: 'Move beyond passive reading to reproducing baseline models, identifying literature gaps, designing experiments, and writing publication-ready papers.',
+                    highlights: [
+                        'Read & synthesize 5–10 IEEE / arXiv / top-conference papers per concept',
+                        'Compare datasets, methodologies, limitations & open research gaps',
+                        'Reproduce baseline architectures & propose measurable improvements',
+                        'Document comparative results into conference/journal research papers'
+                    ],
+                    deliverable: 'Literature matrices, reproducible baseline code, experimental logs & 6 draft research papers.'
+                },
+                {
+                    id: 'projects',
+                    badge: 'Series 05',
+                    title: '100+ Real-World Projects',
+                    outcome: 'Production Engineering Portfolio',
+                    summary: 'Engineer end-to-end solutions spanning all 8 AI skill pillars and 10+ industry domains—from data pipelines to deployed cloud applications.',
+                    highlights: [
+                        'Full-stack integration: React/Streamlit frontends + FastAPI backends',
+                        'Model serving, RAG pipelines, Vector DBs & Multi-Agent workflows',
+                        'Cloud deployment on AWS, GCP, Azure, Render, Netlify & Streamlit',
+                        'Public GitHub repositories with clean READMEs & LinkedIn showcases'
+                    ],
+                    deliverable: 'Deployed live URLs, documented GitHub repos, video demos & measurable impact metrics.'
+                },
+                {
+                    id: 'tools',
+                    badge: 'Series 06',
+                    title: '100+ AI Tools & Libraries',
+                    outcome: 'Technology Adaptability',
+                    summary: 'Stay ahead of the fast-moving AI landscape by installing, building with, benchmarking, and peer-demonstrating 100+ modern AI frameworks.',
+                    highlights: [
+                        'Hands-on setup & mini-app builds across emerging AI/LLM ecosystems',
+                        'Head-to-head framework comparisons for use-case fit & performance',
+                        'Evaluation of licensing, security, API costs & reproducibility',
+                        'Monthly "AI Explorer" peer demonstrations to build technical leadership'
+                    ],
+                    deliverable: 'Tool evaluation checklists, benchmark comparisons & live peer-to-peer demos.'
+                }
+            ];
+
+            const tabsContainer = document.getElementById('series-tabs');
+            const panelContainer = document.getElementById('series-panel');
+            let activeSeriesIndex = 0;
+
+            function renderSeriesTabs() {
+                if (!tabsContainer || !panelContainer) return;
+                tabsContainer.innerHTML = seriesData.map((item, idx) => {
+                    const isActive = idx === activeSeriesIndex;
+                    return `
+                        <button type="button" data-idx="${idx}" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition ${
+                            isActive
+                                ? 'bg-brand-navy text-white shadow-md ring-2 ring-orange-500'
+                                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                        }">
+                            ${item.title}
+                        </button>
+                    `;
+                }).join('');
+
+                const active = seriesData[activeSeriesIndex];
+                panelContainer.innerHTML = `
+                    <div class="grid lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-6 space-y-4">
+                            <div class="flex items-center gap-3">
+                                <span class="px-3 py-1 rounded-lg bg-orange-500/20 border border-orange-400/30 text-orange-300 text-xs font-bold uppercase">${active.badge}</span>
+                                <span class="px-3 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">Outcome: ${active.outcome}</span>
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-black text-white">${active.title}</h3>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">${active.summary}</p>
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4 mt-4">
+                                <div class="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-1">Student Proof / Output</div>
+                                <div class="text-sm text-slate-200">${active.deliverable}</div>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-6 bg-white/5 border border-white/10 rounded-2xl p-6 space-y-3.5">
+                            <div class="text-xs font-bold uppercase tracking-wider text-orange-400">What Students Actually Do</div>
+                            ${active.highlights.map(h => `
+                                <div class="flex items-start gap-3 text-sm text-slate-200">
+                                    <span class="w-5 h-5 rounded-full bg-orange-500/20 text-orange-400 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                    <span>${h}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+
+                tabsContainer.querySelectorAll('button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        activeSeriesIndex = Number(btn.getAttribute('data-idx'));
+                        renderSeriesTabs();
+                    });
+                });
+            }
+
+            renderSeriesTabs();
+
+            // -----------------------------------------------------------------
+            // 3. Interactive Career Ecosystem Diagnostic (8 Job Roles)
+            // -----------------------------------------------------------------
+            const careerData = [
+                {
+                    role: 'Full Stack AI Developer',
+                    zone: 'Builders & Catalysts',
+                    salary: '₹6 – ₹15 LPA',
+                    desc: 'Build end-to-end AI-powered web applications, REST APIs, databases, and scalable user interfaces.',
+                    stack: ['Python', 'FastAPI / Django', 'React / JS', 'PostgreSQL', 'AI API Integration', 'Cloud Deployment'],
+                    project: 'Full-Stack AI Student Performance & Advisory Platform'
+                },
+                {
+                    role: 'Data Scientist',
+                    zone: 'The Data Foundation',
+                    salary: '₹6 – ₹15 LPA',
+                    desc: 'Analyze complex datasets, engineer features, build predictive models, and deliver executive business insights.',
+                    stack: ['Statistics & EDA', 'SQL & Pandas', 'Power BI / BI', 'Predictive Modeling', 'Data Storytelling'],
+                    project: 'Enterprise BI & Predictive Risk Analytics Dashboard'
+                },
+                {
+                    role: 'Machine Learning Engineer',
+                    zone: 'The Intelligence Core',
+                    salary: '₹8 – ₹16 LPA',
+                    desc: 'Develop, train, optimize, and deploy classical and advanced ML models into production pipelines.',
+                    stack: ['Scikit-Learn', 'Ensembles & AutoML', 'Time Series', 'Anomaly Detection', 'Explainable AI', 'MLOps'],
+                    project: 'FinTech Real-Time Transaction Fraud Detection Engine'
+                },
+                {
+                    role: 'Computer Vision Engineer',
+                    zone: 'The Intelligence Core',
+                    salary: '₹8 – ₹18 LPA',
+                    desc: 'Build vision-based AI solutions for medical imaging, semiconductor inspection, object detection, and segmentation.',
+                    stack: ['PyTorch / CNNs', 'YOLO & OpenCV', 'Vision Transformers', 'Segmentation', 'Edge AI / Jetson'],
+                    project: 'Semiconductor Wafer Defect Detection & Medical Triage CV'
+                },
+                {
+                    role: 'NLP & Conversational AI Engineer',
+                    zone: 'The Intelligence Core',
+                    salary: '₹8 – ₹18 LPA',
+                    desc: 'Engineer intelligent chatbots, speech-enabled assistants, document parsers, and semantic search engines.',
+                    stack: ['Transformers', 'Embeddings', 'Speech AI', 'Vector DBs', 'Conversational Pipelines'],
+                    project: 'Intelligent Document Processing & Multilingual Voice Assistant'
+                },
+                {
+                    role: 'Generative AI Engineer',
+                    zone: 'The Autonomous Frontier',
+                    salary: '₹8 – ₹18 LPA',
+                    desc: 'Design and ship LLM-powered products using Retrieval-Augmented Generation (RAG), fine-tuning, and multimodal AI.',
+                    stack: ['LLMs & Prompting', 'Advanced RAG', 'Fine-Tuning (LoRA)', 'LLM Evaluation', 'Multimodal GenAI'],
+                    project: 'Enterprise Knowledge Assistant with Hallucination Guardrails'
+                },
+                {
+                    role: 'Agentic AI Engineer',
+                    zone: 'The Autonomous Frontier',
+                    salary: '₹10 – ₹25 LPA',
+                    desc: 'Architect autonomous AI agents, tool-using workflows, persistent memory systems, and multi-agent orchestration.',
+                    stack: ['Multi-Agent Systems', 'MCP (Model Context Protocol)', 'Tool Calling', 'Memory & Planning', 'Workflow Automation'],
+                    project: 'Multi-Agent Autonomous Marketing & Research Platform (MVP)'
+                },
+                {
+                    role: 'AI Solutions & MLOps Engineer',
+                    zone: 'Builders & Catalysts',
+                    salary: '₹8 – ₹20 LPA',
+                    desc: 'Deploy, scale, secure, and monitor production AI systems across cloud-native infrastructure.',
+                    stack: ['Docker & Kubernetes', 'AWS / GCP / Azure', 'CI/CD & LLMOps', 'Observability', 'System Design & FinOps'],
+                    project: 'Scalable Multi-Tenant Cloud AI Inference Platform'
+                }
+            ];
+
+            const careerBtns = document.getElementById('career-buttons');
+            const careerDetail = document.getElementById('career-detail');
+            let activeCareerIndex = 6; // Default highlight: Agentic AI Engineer
+
+            function renderCareers() {
+                if (!careerBtns || !careerDetail) return;
+                careerBtns.innerHTML = careerData.map((c, idx) => {
+                    const isActive = idx === activeCareerIndex;
+                    return `
+                        <button type="button" data-cidx="${idx}" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold transition flex items-center justify-between ${
+                            isActive
+                                ? 'bg-gradient-to-r from-orange-500 to-amber-600 text-white shadow-glow'
+                                : 'bg-white/5 text-slate-300 hover:bg-white/10'
+                        }">
+                            <span>0${idx + 1}. ${c.role}</span>
+                            <svg class="w-4 h-4 ${isActive ? 'text-white' : 'text-slate-500'}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    `;
+                }).join('');
+
+                const c = careerData[activeCareerIndex];
+                careerDetail.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <span class="px-3 py-1 rounded-lg bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 text-xs font-bold uppercase">${c.zone}</span>
+                        <span class="px-3 py-1 rounded-lg bg-orange-500/20 border border-orange-400/30 text-orange-300 text-xs font-bold">Potential: ${c.salary}</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-black text-white">${c.role}</h3>
+                    <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">${c.desc}</p>
+
+                    <div class="mt-6">
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Core Technical Stack</div>
+                        <div class="flex flex-wrap gap-2">
+                            ${c.stack.map(s => `<span class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/15 text-xs font-semibold text-white">${s}</span>`).join('')}
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-white/10">
+                        <div class="text-xs font-bold uppercase tracking-wider text-emerald-400">Illustrative Capstone Project</div>
+                        <div class="text-sm font-semibold text-white mt-1">${c.project}</div>
+                    </div>
+                `;
+
+                careerBtns.querySelectorAll('button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        activeCareerIndex = Number(btn.getAttribute('data-cidx'));
+                        renderCareers();
+                    });
+                });
+            }
+
+            renderCareers();
+
+            // -----------------------------------------------------------------
+            // BACKEND CONFIGURATION (ONLY used for AI Chat & Submit Interest)
+            // Rest of the website runs 100% statically on Netlify Frontend.
+            // Paste your deployed Render/FastAPI base URL below (no trailing slash):
+            // -----------------------------------------------------------------
+            const BACKEND_BASE_URL = ""; // e.g., "https://pragyanai-rag-api.onrender.com"
+            const CONTACT_INFO_TEXT = "Phone/WhatsApp: +91-9741007422 | Email: sateesh.ambesange@pragyanai.com / pragyan.ai.school@gmail.com";
+
+            // -----------------------------------------------------------------
+            // 4. Submit Interest Handler (Uses Backend Only; Offline -> Contact Numbers)
+            // -----------------------------------------------------------------
+            const form = document.getElementById('application-form');
+            const successBox = document.getElementById('form-success');
+            const successDetail = document.getElementById('form-success-detail');
+            const offlineContactBox = document.getElementById('form-offline-contact');
+
+            if (form) {
+                form.addEventListener('submit', async function (e) {
+                    e.preventDefault();
+                    const submitBtn = form.querySelector('button[type="submit"]');
+                    const origText = submitBtn ? submitBtn.textContent : 'Submit Interest';
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.textContent = 'Submitting...';
+                    }
+
+                    const payload = {
+                        full_name: form.fullName.value.trim(),
+                        phone: form.phone.value.trim(),
+                        email: form.email.value.trim(),
+                        profile: form.profile.value,
+                        track: form.track.value,
+                        message: form.message.value.trim()
+                    };
+
+                    let backendSucceeded = false;
+                    let leadId = '';
+
+                    if (BACKEND_BASE_URL) {
+                        try {
+                            const resp = await fetch(`${BACKEND_BASE_URL}/api/interest`, {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify(payload)
+                            });
+                            if (resp.ok) {
+                                const data = await resp.json();
+                                backendSucceeded = true;
+                                leadId = data.lead_id || '';
+                            }
+                        } catch (err) {
+                            console.warn('Interest backend unreachable:', err);
+                        }
+                    }
+
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = origText;
+                    }
+
+                    if (backendSucceeded) {
+                        form.reset();
+                        form.classList.add('hidden');
+                        if (offlineContactBox) offlineContactBox.classList.add('hidden');
+                        if (successDetail && leadId) {
+                            successDetail.innerHTML = `Thank you! Your interest has been logged (Ref: <strong>${leadId}</strong>). For immediate assistance, contact Sateesh Ambesange at <strong>+91-9741007422</strong> or <strong>sateesh.ambesange@pragyanai.com</strong>.`;
+                        }
+                        if (successBox) successBox.classList.remove('hidden');
+                    } else {
+                        // Backend is offline or not configured -> show direct contact numbers
+                        if (successBox) successBox.classList.add('hidden');
+                        if (offlineContactBox) offlineContactBox.classList.remove('hidden');
+                    }
+                });
+            }
+
+            // -----------------------------------------------------------------
+            // 5. Document RAG Engine (Groq + LangChain API with Offline Contact Fallback)
+            // -----------------------------------------------------------------
+            const ragKnowledgeBase = [
+                {
+                    id: 'diff-1',
+                    doc: 'How Our Program Is Different (PDF 1, Pages 1–3)',
+                    title: 'How PragyanAI Is Different From Traditional Training',
+                    keywords: ['different', 'traditional', 'compare', 'comparison', 'unique', 'philosophy', 'ecosystem', 'dimensions'],
+                    content: 'PragyanAI is not a conventional Data Science or AI training institute. While traditional courses focus on teaching syntax, 2–5 guided assignments, and issuing a paper certificate, PragyanAI integrates technical education, engineering practice, research exploration, product development, entrepreneurship, and career readiness. It measures what a student can explain, implement, demonstrate, research, and build across 6 dimensions: LEARN, EXPLORE, BUILD, RESEARCH, INNOVATE, and EXCEL.'
+                },
+                {
+                    id: 'six-way-2',
+                    doc: 'How Our Program Is Different (PDF 1, Page 4)',
+                    title: 'The Six-Way Learning Methodology',
+                    keywords: ['six-way', '6-way', 'methodology', 'teaching', 'mentoring', 'peer', 'presentation', 'business development'],
+                    content: 'Every concept follows a 6-step learning cycle: (1) Skill Training (expert-led live coding & math), (2) Assignments & Projects (datasets & apps), (3) Peer-to-Peer Learning (discussions & reviews), (4) Presentation (defending technical choices), (5) Teaching & Mentoring (teaching peers & juniors), and (6) Business Development (customer discovery, pitching & value creation). Progression: Understand → Implement → Collaborate → Explain → Teach → Create Value.'
+                },
+                {
+                    id: 'arch-3',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Pages 6 & 33–36)',
+                    title: '6+6 Month Program Architecture & 5 Parallel Tracks',
+                    keywords: ['6+6', 'month', 'duration', 'phase', 'architecture', 'tracks', 'parallel', 'schedule', 'structure'],
+                    content: 'The 12-month journey is split into two 6-month phases. Phase 1 (Months 1–6: Intensive Learning & Engineering) starts with a common Python Full Stack foundation (Python, HTML/CSS/JS, SQL, FastAPI/Flask/Django, REST APIs, Git, React) followed by 5 parallel specialization tracks: Track 1 (Data Science + BI), Track 2 (ML + Advanced ML), Track 3 (DL + CV + Advanced DL), Track 4 (NLP + Advanced NLP), and Track 5 (GenAI + Agentic AI). Phase 2 (Months 7–12: Applied Projects & Career Acceleration) focuses on domain capstones, Startup MVPs, research papers, industry immersion, and placement preparation.'
+                },
+                {
+                    id: 'skills-4',
+                    doc: 'Both Program PDFs (PDF 1 Pages 4–5, PDF 2 Pages 8–9)',
+                    title: '8 Core AI Skill Pillars',
+                    keywords: ['8 skills', 'pillars', 'curriculum', 'syllabus', 'python', 'data science', 'bi', 'ml', 'deep learning', 'nlp', 'genai', 'agentic'],
+                    content: 'The 8 core AI Skill Pillars are: (1) Python Full Stack (Python, JS, React, FastAPI, SQL, Git, testing), (2) Data Science (Statistics, EDA, Pandas, storytelling), (3) Business Intelligence, Cloud & MLOps (pipelines, Spark, Docker, Kubernetes, CI/CD), (4) Machine Learning & Advanced ML (Regression, Classification, Ensembles, Time Series, Anomaly Detection, AutoML, XAI), (5) Deep Learning & Computer Vision (CNNs, Transformers, YOLO, segmentation), (6) NLP & Conversational AI (embeddings, speech, chatbots, RAG), (7) Generative AI & LLM Engineering (LLMs, fine-tuning, RAG, evaluation, multimodal), and (8) Agentic AI (agent orchestration, tools, memory, MCP, multi-agent systems).'
+                },
+                {
+                    id: 'adv-5',
+                    doc: 'Both Program PDFs (PDF 1 Pages 6–7, PDF 2 Page 10)',
+                    title: '12 Advanced & Emerging Domains',
+                    keywords: ['12 advanced', 'domains', 'quantum', 'cybersecurity', 'iot', 'drone', 'robotics', 'big data', 'system design', 'mlops', 'vibe coding', 'ui/ux'],
+                    content: 'Beyond the 8 core skills, learners explore 12 advanced domains: (1) Big Data (Hadoop, Spark, Kafka, Lakehouse), (2) Edge AI, IoT, Drones & Robotics (Raspberry Pi, Jetson, TinyML), (3) AI for Cybersecurity & SOC Agents, (4) AI for Quantum Computing (Qiskit, QML), (5) Product Engineering, SDLC, Agile, Scrum & DevOps, (6) Design Thinking & Solution Architecture, (7) Rapid Prototyping & Vibe Coding, (8) UI/UX & Human-Centred Design (Figma), (9) MLOps, LLMOps & Cloud Engineering, (10) AI Security, Governance & Responsible AI, (11) AI Research & Distributed Training, and (12) Industry Domain Innovation & System Design (HLD/LLD).'
+                },
+                {
+                    id: '6x100-6',
+                    doc: 'Both Program PDFs (PDF 1 Pages 9–14, PDF 2 Pages 15–22)',
+                    title: 'The 6 × 100+ Learning Framework (600+ Activities)',
+                    keywords: ['6x100', '600', '100+', 'series', 'concepts', 'tools', 'startup ideas', 'research concepts', 'hackathon problems'],
+                    content: 'The 6×100+ Framework provides 600+ structured exposure activities: (1) 100+ Key Concepts (CSE & AI deep dives, Math for AI, 200+ DSA problems, DBs, Cloud & QA), (2) 100+ Hackathon Problem Statements (6-step scoping & architecture design), (3) 100+ Startup Idea Explorations (personas, USP, business models), (4) 100+ Research Concept Explorations (reading 5–10 papers per concept & finding gaps), (5) 100+ Real-World Projects across 8 skills & 10+ industries, and (6) 100+ AI Tools & Libraries benchmarked and peer-demonstrated.'
+                },
+                {
+                    id: 'mandatory-7',
+                    doc: 'Both Program PDFs (PDF 1 Pages 14–16, PDF 2 Pages 23–24)',
+                    title: '6 Mandatory Experiential Deliverables',
+                    keywords: ['mandatory', 'deliverables', 'outcomes', '6 hackathons', 'seminars', 'research papers', 'mvp', 'pitches', 'references', 'rewards'],
+                    content: 'Every student works toward 6 mandatory experiential outcomes: (1) 6 Hackathons (teamwork & prototypes), (2) 6 Technical Seminars (industry exposure & presentations), (3) 6 Research Papers (experimentation & IEEE/conference drafting), (4) 6 MVPs / Real Projects (working, tested, deployed products), (5) 6 Startup Pitches (problem, novelty, customer & business model across 10 domains), and (6) 6 Industry References (business development & networking practice with goodies/cash rewards per reference).'
+                },
+                {
+                    id: 'levels-8',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Pages 37–46)',
+                    title: 'Six Levels of Project-Based Learning (Complexity Ladder)',
+                    keywords: ['6 levels', 'complexity', 'ladder', 'level 1', 'level 2', 'level 3', 'level 4', 'level 5', 'level 6', 'projects'],
+                    content: 'Projects scale progressively across 6 levels: Level 1 (Basic Concept Projects in Colab/Kaggle/Streamlit), Level 2 (Advanced Concept Apps integrating React, FastAPI, PostgreSQL/MongoDB & ML APIs), Level 3 (Main Industry Projects integrating 3–5 skills with Vector DBs & cloud deployment), Level 4 (Extended Hackathons solving unfamiliar challenges in teams for a technical jury), Level 5 (Research-Based Projects reproducing baselines & writing IEEE/Scopus papers), and Level 6 (Startup MVP Development with real users, Agentic AI layers, pitch decks & business models).'
+                },
+                {
+                    id: '3070-9',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Page 56)',
+                    title: '30:70 Theory-to-Practice Model',
+                    keywords: ['30:70', '30 70', 'theory', 'practice', 'faculty', 'mentors', 'senior', 'junior'],
+                    content: 'PragyanAI operates on a 30:70 Theory-to-Practice model. 30% Theory is led by Senior Faculties (industry experts with 10+ years of experience or PhD holders) and Junior Faculties (engineers with 1–3 years experience) covering fundamentals and industry context. 70% Practice combines AI as a daily learning partner, peer-to-peer collaboration, mentor reviews, and hands-on real-world building.'
+                },
+                {
+                    id: '10x-10',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Pages 57–59)',
+                    title: 'PragyanAI 10X Strategy & Value Synthesis',
+                    keywords: ['10x', 'strategy', 'hours', 'labs', 'mini projects', 'stipend', 'immersion', 'metric'],
+                    content: 'The 10X Strategy stacks 10 multipliers: (1X) High-hour expert teaching, (2X) 50–100 module case studies, (3X) Peer learning, (4X) Monthly project demos, (5X) Monthly AI Explorer tool demos, (6X) Team Project Hack Challenges, (7X) 11 major projects + 1 live company project (with stipend), (8X) Optional 4–6 month industry immersion, (9X) 100+ Level-Up project series, and (10X) 24/48/72-hour hackathons. Compared to market programs, PragyanAI offers 1,000+ learning hours (vs 200–500), 500+ hands-on labs (vs 100–200), 100+ mini projects (vs 10–30), advanced Agentic AI, and guaranteed Startup MVP exposure.'
+                },
+                {
+                    id: 'roles-11',
+                    doc: 'Both Program PDFs (PDF 1 Pages 7–8, PDF 2 Pages 11–14 & 31)',
+                    title: '8 High-Impact Job Roles & Career Pathways',
+                    keywords: ['job', 'roles', 'careers', 'placement', 'interview', 'developer', 'scientist', 'engineer', 'mlops'],
+                    content: 'Graduates prepare for 8 high-impact AI roles: (1) Full Stack AI Developer, (2) Data Scientist, (3) Machine Learning Engineer, (4) Computer Vision Engineer, (5) NLP & Conversational AI Engineer, (6) Generative AI Engineer, (7) Agentic AI Engineer, and (8) AI Solutions & MLOps Engineer. Career readiness includes role-based skill mapping, GitHub/LinkedIn portfolios, DSA & system design prep, mock interviews, and internship/placement support.'
+                },
+                {
+                    id: 'domains-12',
+                    doc: 'Both Program PDFs (PDF 1 Pages 14–15 & 18–19, PDF 2 Pages 26–27)',
+                    title: '10 Industry Domains for Applied AI',
+                    keywords: ['industry', 'healthcare', 'fintech', 'agriculture', 'ev', 'semiconductor', 'cybersecurity', 'manufacturing', 'retail', 'edtech', 'smart cities'],
+                    content: 'Students apply AI across 10 real industry domains: Healthcare & Life Sciences (medical image triage), FinTech & Banking (fraud anomaly detection), Agriculture (crop disease CV), EV & Renewable Energy (battery analytics), Semiconductor & Electronics (chip defect detection & yield), Cybersecurity (SOC alert assistants), Manufacturing 4.0 (predictive maintenance), Retail & E-commerce (recommenders), Education & EdTech (Agentic AI tutors), and Real Estate & Smart Cities (traffic analytics).'
+                },
+                {
+                    id: 'pricing-13',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Page 60)',
+                    title: 'Founding Batch Fee Structure & Salary ROI',
+                    keywords: ['fee', 'fees', 'cost', 'price', 'pricing', 'investment', 'salary', 'lpa', 'roi', 'success fee', 'discount', 'founding batch'],
+                    content: 'For the Founding Batch (First 100 learners), the total value is ₹1,00,000 (discounted from standard ₹1,50,000), structured as: ₹50,000 Initial Training Fee + ₹50,000 Success Fee (payable only after placement). Industry salary benchmarks for target roles are: AI Engineer (₹6–15 LPA), GenAI Engineer (₹8–18 LPA), and Agentic AI Engineer (₹10–25 LPA). Note: Placement outcomes depend on individual performance, portfolio quality, and employer selection.'
+                },
+                {
+                    id: 'founder-14',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Pages 48–55 & 62–63)',
+                    title: 'Founder Sateesh Ambesange & Institutional Credentials',
+                    keywords: ['founder', 'sateesh', 'ambesange', 'ceo', 'trainer', 'nitk', 'stanford', 'intel', 'samsung', 'iit guwahati', 'jntuh', 'dpiit', 'startup'],
+                    content: 'PragyanAI (Pragyan SmartAI Technology LLP, Bengaluru) is founded by Sateesh Ambesange—NITK Alumni with 25+ years of global product IT experience at Intel, Samsung, Philips, and SanDisk across India, USA, and Japan. He is a Stanford Ignite Fellow, Stanford Seed Spark Fellow, IIMA Business Strategy Fellow, and SLP Fellow. He has served as a Resource Person for IIT Guwahati E&ICT Academy (MeitY), JNTU Hyderabad (DILT), and IMS Ghaziabad. PragyanAI is DPIIT Startup India certified (DIPP86007), Startup Karnataka registered, Elevate Winner, and connected with NASSCOM 10,000 Startups, IIMB NSRCEL, IIIT-B Innovation Centre, VTU, and NSDC.'
+                },
+                {
+                    id: 'eval-15',
+                    doc: 'Both Program PDFs (PDF 1 Pages 19–21, PDF 2 Pages 28–29)',
+                    title: 'Evidence-Based Evaluation & Capability Portfolio',
+                    keywords: ['evaluation', 'assessment', 'portfolio', 'proof', 'github', 'grading', 'certificate'],
+                    content: 'Students are evaluated continuously through evidence rather than attendance alone. Every learner graduates with a Demonstrable Capability Portfolio across 3 pillars: Technical Proof (GitHub commits, DSA, concept talks, tool benchmarks), Build Proof (working apps, 6 deployed MVPs, documentation), and Innovation Proof (6 research papers, 6 hackathons, 6 startup pitches, 6 industry references).'
+                },
+                {
+                    id: 'extended-16',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Page 44)',
+                    title: 'Optional Extended Track for Working Professionals',
+                    keywords: ['working professionals', 'extended track', 'enterprise', 'architect', 'finops', 'microservices', 'scalable'],
+                    content: 'An optional Extended Track is designed for working professionals, tech leads, and aspiring solution architects covering: (1) System Design (HLD/LLD, Microservices, Event-Driven, Kafka, Caching, CDN), (2) Enterprise AI Solutions & Governance, (3) Design Thinking (Empathize to MVP), and (4) Scalable Cloud-Native Techniques (Docker, Kubernetes, Observability, FinOps).'
+                },
+                {
+                    id: 'contact-17',
+                    doc: 'Passed Out Student Program - Pitch (PDF 2, Pages 62–63)',
+                    title: 'Contact Information & Application Details',
+                    keywords: ['contact', 'phone', 'email', 'address', 'bengaluru', 'bangalore', 'apply', 'call', 'whatsapp'],
+                    content: 'You can reach Founder & CEO Sateesh Ambesange at Phone/WhatsApp: +91-9741007422, Email: sateesh.ambesange@pragyanai.com or pragyan.ai.school@gmail.com. Registered office: Pragyan SmartAI Technology LLP, Akshayanagar, Bengaluru, Karnataka, India.'
+                },
+                {
+                    id: 'media-18',
+                    doc: 'Website Media & NotebookLM Guides',
+                    title: 'Video, Audio & NotebookLM Resources',
+                    keywords: ['video', 'audio', 'youtube', 'notebooklm', 'pdf', 'download', 'brochure'],
+                    content: 'You can watch the official program video walkthrough (https://youtu.be/Kk7CxtadiCQ), listen to the audio deep-dive (https://youtu.be/IG-xto0ob44), download both official PDF brochures in the Media Hub section, or explore our 4 interactive Google NotebookLM workspaces.'
+                }
+            ];
+
+            function retrieveTopChunks(query, topK = 3) {
+                const stopWords = new Set(['the', 'is', 'are', 'a', 'an', 'and', 'or', 'of', 'to', 'in', 'for', 'on', 'with', 'how', 'what', 'who', 'where', 'when', 'why', 'can', 'do', 'does', 'about', 'me', 'tell', 'explain', 'pragyanai', 'program']);
+                const cleanTokens = query
+                    .toLowerCase()
+                    .replace(/[^a-z0-9+:\s-]/g, ' ')
+                    .split(/\s+/)
+                    .filter(t => t.length > 1 && !stopWords.has(t));
+
+                const scored = ragKnowledgeBase.map(chunk => {
+                    const haystack = (chunk.title + ' ' + chunk.content + ' ' + chunk.keywords.join(' ')).toLowerCase();
+                    let score = 0;
+
+                    cleanTokens.forEach(token => {
+                        if (chunk.keywords.some(k => k.includes(token) || token.includes(k))) score += 5;
+                        if (chunk.title.toLowerCase().includes(token)) score += 4;
+                        if (haystack.includes(token)) score += 2;
+                    });
+
+                    const qLower = query.toLowerCase();
+                    chunk.keywords.forEach(k => {
+                        if (qLower.includes(k)) score += 6;
+                    });
+
+                    return { chunk, score };
+                });
+
+                scored.sort((a, b) => b.score - a.score);
+                const top = scored.filter(item => item.score > 0).slice(0, topK);
+
+                if (top.length === 0) {
+                    return [
+                        { chunk: ragKnowledgeBase[0], score: 1 },
+                        { chunk: ragKnowledgeBase[2], score: 1 },
+                        { chunk: ragKnowledgeBase[12], score: 1 }
+                    ];
+                }
+                return top;
+            }
+
+            async function generateRAGAnswer(userQuery, retrievedItems) {
+                // 1. Primary Mode: Call deployed Groq + LangChain RAG Backend (/api/chat)
+                if (BACKEND_BASE_URL) {
+                    try {
+                        const resp = await fetch(`${BACKEND_BASE_URL}/api/chat`, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ question: userQuery, user_name: 'Netlify Website Visitor' })
+                        });
+                        if (resp.ok) {
+                            const data = await resp.json();
+                            if (data && data.answer) {
+                                return {
+                                    text: data.answer,
+                                    mode: `${data.model || 'Groq + LangChain RAG'} • GitHub Logged (${data.log_id || 'OK'})`
+                                };
+                            }
+                        }
+                    } catch (err) {
+                        console.warn('Groq LangChain backend unreachable, showing contact info & local guide:', err);
+                    }
+                }
+
+                // 2. Backend Offline Fallback: Show Contact Numbers + Grounded Local Document Summary
+                const synthesized = retrievedItems
+                    .map((item, i) => `**${item.chunk.title}** [Source ${i + 1}]:\n${item.chunk.content}`)
+                    .join('\n\n');
+                const contactFooter = `\n\n**Live AI Backend Currently Offline — Direct Contact:**\n${CONTACT_INFO_TEXT}`;
+                return {
+                    text: synthesized + contactFooter,
+                    mode: 'Backend Offline • Direct Contact & Local Guide'
+                };
+            }
+
+            function formatRAGText(raw) {
+                const escaped = raw
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;');
+                return escaped
+                    .replace(/\*\*(.+?)\*\*/g, '<strong class="text-white font-semibold">$1</strong>')
+                    .replace(/\n\n/g, '</p><p class="mt-2.5">')
+                    .replace(/\n/g, '<br>');
+            }
+
+            const ragForm = document.getElementById('rag-form');
+            const ragInput = document.getElementById('rag-input');
+            const ragMessages = document.getElementById('rag-messages');
+            const ragClearBtn = document.getElementById('rag-clear-btn');
+            const ragChips = document.querySelectorAll('.rag-prompt-chip');
+
+            function appendUserMessage(text) {
+                const div = document.createElement('div');
+                div.className = 'flex justify-end';
+                div.innerHTML = `
+                    <div class="bg-gradient-to-r from-orange-500 to-amber-600 text-white rounded-2xl rounded-tr-none px-4 py-3 text-sm max-w-xl shadow-md">
+                        ${text.replace(/</g, '&lt;').replace(/>/g, '&gt;')}
+                    </div>
+                `;
+                ragMessages.appendChild(div);
+                ragMessages.scrollTop = ragMessages.scrollHeight;
+            }
+
+            function appendLoadingBubble() {
+                const div = document.createElement('div');
+                div.id = 'rag-loading-bubble';
+                div.className = 'flex items-start gap-3';
+                div.innerHTML = `
+                    <div class="w-8 h-8 rounded-lg bg-orange-500/20 border border-orange-400/30 text-orange-400 flex items-center justify-center shrink-0 text-xs font-black">AI</div>
+                    <div class="bg-white/10 border border-white/10 rounded-2xl rounded-tl-none px-4 py-3 text-sm text-slate-300 flex items-center gap-2">
+                        <span class="w-2 h-2 bg-orange-400 rounded-full animate-bounce"></span>
+                        <span class="w-2 h-2 bg-cyan-400 rounded-full animate-bounce" style="animation-delay:0.15s"></span>
+                        <span class="w-2 h-2 bg-orange-400 rounded-full animate-bounce" style="animation-delay:0.3s"></span>
+                        <span class="text-xs ml-1">Retrieving PDF chunks & generating answer...</span>
+                    </div>
+                `;
+                ragMessages.appendChild(div);
+                ragMessages.scrollTop = ragMessages.scrollHeight;
+                return div;
+            }
+
+            function appendAssistantMessage(answerObj, retrievedItems) {
+                const div = document.createElement('div');
+                div.className = 'flex items-start gap-3';
+
+                const citationsHtml = retrievedItems.map((item, idx) => `
+                    <div class="bg-slate-950/70 border border-white/10 rounded-xl p-3 text-xs">
+                        <div class="flex items-center justify-between gap-2 text-cyan-300 font-bold mb-1">
+                            <span>Source ${idx + 1}: ${item.chunk.title}</span>
+                            <span class="text-[10px] text-slate-400">${item.chunk.doc}</span>
+                        </div>
+                        <p class="text-slate-400 leading-relaxed">${item.chunk.content}</p>
+                    </div>
+                `).join('');
+
+                div.innerHTML = `
+                    <div class="w-8 h-8 rounded-lg bg-orange-500/20 border border-orange-400/30 text-orange-400 flex items-center justify-center shrink-0 text-xs font-black">AI</div>
+                    <div class="bg-white/10 border border-white/10 rounded-2xl rounded-tl-none p-4 text-sm text-slate-200 max-w-2xl leading-relaxed space-y-3">
+                        <div class="flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-emerald-400">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                            ${answerObj.mode} • ${retrievedItems.length} Sources Retrieved
+                        </div>
+                        <p>${formatRAGText(answerObj.text)}</p>
+                        <details class="pt-2 border-t border-white/10">
+                            <summary class="cursor-pointer text-xs font-semibold text-cyan-400 hover:text-cyan-300 select-none">Inspect Retrieved PDF Citations (${retrievedItems.length})</summary>
+                            <div class="mt-2.5 space-y-2">${citationsHtml}</div>
+                        </details>
+                    </div>
+                `;
+                ragMessages.appendChild(div);
+                ragMessages.scrollTop = ragMessages.scrollHeight;
+            }
+
+            async function handleRAGQuery(query) {
+                const trimmed = query.trim();
+                if (!trimmed || !ragMessages) return;
+
+                appendUserMessage(trimmed);
+                if (ragInput) ragInput.value = '';
+
+                const loader = appendLoadingBubble();
+                const retrieved = retrieveTopChunks(trimmed, 3);
+                const answer = await generateRAGAnswer(trimmed, retrieved);
+
+                if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+                appendAssistantMessage(answer, retrieved);
+            }
+
+            if (ragForm) {
+                ragForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    handleRAGQuery(ragInput.value);
+                });
+            }
+
+            ragChips.forEach(chip => {
+                chip.addEventListener('click', () => {
+                    handleRAGQuery(chip.textContent);
+                });
+            });
+
+            if (ragClearBtn) {
+                ragClearBtn.addEventListener('click', () => {
+                    ragMessages.innerHTML = `
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-orange-500/20 border border-orange-400/30 text-orange-400 flex items-center justify-center shrink-0 text-xs font-black">AI</div>
+                            <div class="bg-white/10 border border-white/10 rounded-2xl rounded-tl-none p-4 text-sm text-slate-200 max-w-2xl leading-relaxed">
+                                <p>Chat reset! Ask me anything about the <strong>PragyanAI 6+6 Month AI Engineering & Innovation Program</strong>.</p>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
